@@ -1,0 +1,83 @@
+{
+  "session_id": "session-35892999ef50",
+  "created_at": "2026-04-19T13:47:09.976196+00:00",
+  "updated_at": "2026-04-19T13:47:09.976233+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-19T13:47:09.976226+00:00",
+      "question": "小米汽车近几年发展情况如何",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "小米汽车 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#01810",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 营业收入=NA亿元；2022年 净利润=NA亿元；2023年 营业收入=NA亿元；2023年 净利润=NA亿元；2023年 研发费用=NA亿元；2024年 营业收入=328.00亿元；2024年 净利润=-62.00亿元；2024年 研发费用=240.50亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "小米汽车 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#01810",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 年度销量=NA万辆；2022年 新能源汽车年度销量=NA万辆；2023年 年度销量=NA万辆；2023年 新能源汽车年度销量=NA万辆；2024年 年度销量=13.69万辆；2024年 新能源汽车年度销量=13.69万辆；2024年 单车营收=23.96万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "小米汽车 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#01810",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 被执行案件数量=0件；2023年 被执行案件数量=0件；2024年 被执行案件数量=0件；2024年 失信被执行次数=0次",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-19",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "小米汽车近三年发展情况显示，2024年营业收入显著增长，但净利润亏损，研发投入巨大。销量方面，2024年实现突破，新能源汽车销量与总销量持平。司法合规方面表现良好，无被执行案件。"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "session_id": "session-1d3660d44d85",
+  "created_at": "2026-04-18T15:32:03.715056+00:00",
+  "updated_at": "2026-04-18T15:32:59.340247+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T15:32:03.715072+00:00",
+      "question": "无额欧去哦饿哦",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：无额欧去哦饿哦"
+    },
+    {
+      "timestamp": "2026-04-18T15:32:10.361403+00:00",
+      "question": "打撒非凡哥",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：打撒非凡哥"
+    },
+    {
+      "timestamp": "2026-04-18T15:32:34.789619+00:00",
+      "question": "小米汽车近期运营风险有吗",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "“老头乐”向小米汽车致歉，承认小米有相关设计专利权，已撤回 ...",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3a40a903e4fc083e659d60bb1ed7a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260327A07IPA00&c=12456018359184695803&mkt=en-ww",
+          "published_at": "Fri, 27 Mar 2026 15:36:00 GMT",
+          "excerpt": "红星资本局3月27日消息，今日晚间，山东燕鲁新能源车业有限公司（简称“燕鲁新能源”）在社交平台发布声明，就近日媒体发布的公司与小米汽车公司的专利争议致歉。 燕鲁新能源称，小米公司拥有相关设计的专利权。公司在了解相关法律法规后，基于对知识 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "小米汽车再挖特斯拉高管！",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3a40a903e4fc083e659d60bb1ed7a&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-04-06%2fdoc-inhtrqcf5325818.shtml&c=4897518705104747191&mkt=en-ww",
+          "published_at": "Mon, 06 Apr 2026 06:42:00 GMT",
+          "excerpt": "洛伦茨并非唯一跳槽至小米的特斯拉运营人员。至少还有另一位前特斯拉欧洲运营员工已入职小米，这意味着小米正针对性招揽特斯拉在欧洲的物流领域专业人才。 该动态收到数十条祝贺评论，其中包括前特斯拉同事，尤为引人注意的是，另一位同样曾任职于特斯拉欧洲运营部门、现已加入小米的马文・ M 也留言称，二人将在新公司继续共事。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "小米汽车近期运营风险较低，主要关注点在于专利争议和人才招聘。"
+    },
+    {
+      "timestamp": "2026-04-18T15:32:59.340238+00:00",
+      "question": "小米汽车很多事卡浩丰科技浩丰科技户籍卡",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-18",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "小米汽车近期运营风险较低，但需关注专利争议和人才招聘问题。"
+    }
+  ]
+}

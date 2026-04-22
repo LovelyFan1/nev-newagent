@@ -1,0 +1,81 @@
+{
+  "case_index": 5,
+  "description": "相对时间解析",
+  "query": "上汽集团去年的总资产",
+  "status_code": 200,
+  "success": true,
+  "error_message": "",
+  "response": {
+    "status": "completed",
+    "session_id": "session-217c31ca7c0d",
+    "clarification": {
+      "required": false,
+      "questions": []
+    },
+    "answer": {
+      "summary": "根据用户请求，需要分析上汽集团去年的总资产情况。由于提供的证据中没有直接关于上汽集团去年总资产的数据，因此无法直接得出结论。",
+      "user_facing_reply": "很抱歉，根据目前提供的信息，我们无法得知上汽集团去年的总资产数据。建议您查阅上汽集团的年度财务报告，那里会有详细的总资产数据。",
+      "intent_type": "analysis",
+      "final_decision": null,
+      "decision_confidence": null,
+      "decision_conditions": [],
+      "key_findings": [
+        "缺少上汽集团去年总资产的直接数据"
+      ],
+      "risk_level": "unknown",
+      "recommendations": [
+        "查阅上汽集团的年度财务报告获取总资产数据"
+      ],
+      "traceable_conclusions": [
+        {
+          "conclusion": "缺少上汽集团去年总资产的直接数据",
+          "evidence_refs": [
+            "ev_local_001",
+            "ev_local_002",
+            "ev_ak_001"
+          ]
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "evidence_id": "ev_local_001",
+        "source_type": "local_indicator",
+        "source": "indicator_service",
+        "title": "富奥股份 指标摘要",
+        "url_or_path": "local://indicators/000030.SZ_2022-12-31.json",
+        "published_at": "2022-12-31",
+        "excerpt": "富奥股份 综合评分 N/A，风险等级 YELLOW，关注项: 新能源转型落后行业。",
+        "confidence": 0.88,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_local_002",
+        "source_type": "local_indicator",
+        "source": "indicator_service",
+        "title": "潍柴动力 指标摘要",
+        "url_or_path": "local://indicators/000338.SZ_2022-12-31.json",
+        "published_at": "2022-12-31",
+        "excerpt": "潍柴动力 综合评分 N/A，风险等级 YELLOW，关注项: 新能源转型落后行业。",
+        "confidence": 0.88,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_ak_001",
+        "source_type": "web",
+        "source": "akshare_eastmoney_news",
+        "title": "A股 上汽集团(600104) 相关资讯（东财）",
+        "url_or_path": null,
+        "published_at": "2026-04-21",
+        "excerpt": "600104 — http://finance.eastmoney.com/a/202604203710339919.html",
+        "confidence": 0.62,
+        "evidence_type": "fact"
+      }
+    ],
+    "confidence": {
+      "score": 0.3,
+      "level": "low",
+      "rationale": "由于缺少直接相关的财务数据，置信度较低"
+    }
+  }
+}

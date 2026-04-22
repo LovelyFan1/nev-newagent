@@ -1,0 +1,124 @@
+{
+  "case_index": 3,
+  "description": "多企业财务对比",
+  "query": "对比比亚迪、长城汽车、蔚来的营收",
+  "status_code": 200,
+  "success": true,
+  "error_message": "",
+  "response": {
+    "status": "completed",
+    "session_id": "session-577961e732ba",
+    "clarification": {
+      "required": false,
+      "questions": []
+    },
+    "answer": {
+      "summary": "对比比亚迪、长城汽车、蔚来近三年营收情况，比亚迪数据明确，长城汽车和蔚来数据不足。",
+      "user_facing_reply": "根据现有数据，比亚迪近三年的营收情况比较明确，2024年营业收入达到了7771.02亿元。而关于长城汽车和蔚来的具体营收数据，我们目前没有足够的信息来进行对比分析。",
+      "intent_type": "analysis",
+      "final_decision": null,
+      "decision_confidence": null,
+      "decision_conditions": [],
+      "key_findings": [
+        "比亚迪2024年营业收入为7771.02亿元",
+        "长城汽车和蔚来的营收数据不足"
+      ],
+      "risk_level": "medium",
+      "recommendations": [
+        "建议进一步获取长城汽车和蔚来近三年的营收数据进行对比分析"
+      ],
+      "traceable_conclusions": [
+        {
+          "conclusion": "比亚迪2024年营业收入为7771.02亿元",
+          "evidence_refs": [
+            "ev_db_001"
+          ]
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "evidence_id": "ev_db_001",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 财务指标摘录（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 营业收入=7771.02亿元；2024年 净利润=402.54亿元；2024年 研发费用=531.95亿元；2024年 经营活动现金流=1334.54亿元",
+        "confidence": 0.92,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_db_002",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 产销与单车指标（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 年度销量=427.21万辆；2024年 新能源汽车年度销量=427.21万辆；2024年 单车营收=18.19万元/辆",
+        "confidence": 0.9,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_db_003",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 司法与合规摘录（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=2.16%",
+        "confidence": 0.85,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_local_001",
+        "source_type": "local_indicator",
+        "source": "indicator_service",
+        "title": "比亚迪 指标摘要",
+        "url_or_path": "local://indicators/002594_2024-09-30.json",
+        "published_at": "2024-09-30",
+        "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+        "confidence": 0.88,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_ak_001",
+        "source_type": "web",
+        "source": "akshare_eastmoney_news",
+        "title": "A股 长城汽车(601633) 相关资讯（东财）",
+        "url_or_path": null,
+        "published_at": "2026-04-21",
+        "excerpt": "601633 — http://finance.eastmoney.com/a/202604213711710446.html",
+        "confidence": 0.62,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_ak_002",
+        "source_type": "web",
+        "source": "akshare_eastmoney_news",
+        "title": "A股 比亚迪(002594) 相关资讯（东财）",
+        "url_or_path": null,
+        "published_at": "2026-04-21",
+        "excerpt": "002594 — http://finance.eastmoney.com/a/202604203710652881.html",
+        "confidence": 0.62,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_ak_003",
+        "source_type": "web",
+        "source": "akshare_hk_daily",
+        "title": "港股 蔚来(09866) 近期日线摘录",
+        "url_or_path": null,
+        "published_at": "20260421",
+        "excerpt": "date=2026-04-16; open=51.25; high=52.8; low=51.0; close=52.7; volume=6310274.0; amount=330822199.0 | date=2026-04-17; open=54.0; high=54.95; low=53.8; close=54.5; volume=4398976.0; amount=239301277.0 | date=2026-04-20; open=53.75; high=54.1; low=53.1; close=53.25; volume=4078349.0; amount=218104130.0",
+        "confidence": 0.68,
+        "evidence_type": "fact"
+      }
+    ],
+    "confidence": {
+      "score": 0.6,
+      "level": "medium",
+      "rationale": "置信度中等，因为只获取到比亚迪的营收数据，长城汽车和蔚来的数据不足"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "stock_code": "09868",
+  "enterprise_name": "小鹏汽车",
+  "report_date": "2022-12-31",
+  "data_quality": {
+    "completeness": 0.65,
+    "missing_fields": [],
+    "unit_warnings": [
+      "港股样本由清洗缓存构造，部分财务字段缺失采用保守默认值。"
+    ],
+    "data_warnings": []
+  },
+  "indicators": {
+    "financial_health": {
+      "current_ratio": "N/A",
+      "quick_ratio": "N/A",
+      "cashflow_coverage": "N/A",
+      "debt_ebitda_ratio": "N/A",
+      "roe": "N/A",
+      "operating_profit_margin": "N/A",
+      "asset_turnover": "N/A",
+      "inventory_turnover": "N/A",
+      "receivables_turnover": "N/A"
+    },
+    "industry_position": {
+      "nev_penetration": "96.36%",
+      "nev_gap": 61.36,
+      "sales_deviation_rate": 0.0,
+      "revenue_per_vehicle": "N/A"
+    },
+    "legal_risk": {
+      "execution_ratio": "N/A",
+      "dishonest_count": 0,
+      "commercial_paper_default": 0
+    },
+    "operation": {
+      "rd_capitalization_ratio": "N/A",
+      "free_cashflow": "N/A",
+      "guarantee_ratio": "N/A",
+      "recall_density": "N/A"
+    }
+  },
+  "overall": {
+    "risk_level_color": "YELLOW",
+    "risk_level_grade": "B",
+    "confidence": 0.65,
+    "key_warnings": [
+      "样本数据主要来自销量与部分公开清洗指标，建议结合财报进一步核验。"
+    ],
+    "calculation_notes": "该指标文件由缓存数据自动生成，用于补齐港股车企评分入口。"
+  }
+}

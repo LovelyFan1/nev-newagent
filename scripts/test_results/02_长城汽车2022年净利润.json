@@ -1,0 +1,116 @@
+{
+  "case_index": 2,
+  "description": "单企业财务指标",
+  "query": "长城汽车2022年净利润",
+  "status_code": 200,
+  "success": true,
+  "error_message": "",
+  "response": {
+    "status": "completed",
+    "session_id": "session-97efadeea7d4",
+    "clarification": {
+      "required": false,
+      "questions": []
+    },
+    "answer": {
+      "summary": "根据提供的证据，长城汽车2022年的净利润数据未直接披露，但可以从其他财务指标推断其盈利能力。",
+      "user_facing_reply": "您好，根据目前可获取的数据，我们并没有直接的2022年长城汽车净利润的具体数字。不过，我们可以看到2024年长城汽车的净利润为126.60亿元，这可以作为参考，了解公司的盈利能力。如果需要2022年的具体数据，建议查阅公司的年度报告。",
+      "intent_type": "analysis",
+      "final_decision": null,
+      "decision_confidence": null,
+      "decision_conditions": [],
+      "key_findings": [
+        "长城汽车2022年净利润数据未披露",
+        "2024年净利润为126.60亿元",
+        "2024年年度销量为123.33万辆"
+      ],
+      "risk_level": "unknown",
+      "recommendations": [
+        "查阅长城汽车年度报告获取详细财务数据",
+        "关注长城汽车产销数据变化对净利润的影响"
+      ],
+      "traceable_conclusions": [
+        {
+          "conclusion": "长城汽车2022年净利润数据未披露",
+          "evidence_refs": [
+            "ev_db_001"
+          ]
+        },
+        {
+          "conclusion": "2024年长城汽车净利润为126.60亿元",
+          "evidence_refs": [
+            "ev_db_001"
+          ]
+        },
+        {
+          "conclusion": "2024年长城汽车年度销量为123.33万辆",
+          "evidence_refs": [
+            "ev_db_002"
+          ]
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "evidence_id": "ev_db_001",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "长城汽车 财务指标摘录（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#601633",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 营业收入=2021.95亿元；2024年 净利润=126.60亿元；2024年 研发费用=93.04亿元；2024年 经营活动现金流=NA亿元",
+        "confidence": 0.92,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_db_002",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "长城汽车 产销与单车指标（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#601633",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 年度销量=123.33万辆；2024年 新能源汽车年度销量=32.18万辆；2024年 单车营收=16.39万元/辆",
+        "confidence": 0.9,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_db_003",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "长城汽车 司法与合规摘录（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#601633",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=0%",
+        "confidence": 0.85,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_local_001",
+        "source_type": "local_indicator",
+        "source": "indicator_service",
+        "title": "长城汽车 指标摘要",
+        "url_or_path": "local://indicators/601633_2024-09-30.json",
+        "published_at": "2024-09-30",
+        "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+        "confidence": 0.88,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_ak_001",
+        "source_type": "web",
+        "source": "akshare_eastmoney_news",
+        "title": "A股 长城汽车(601633) 相关资讯（东财）",
+        "url_or_path": null,
+        "published_at": "2026-04-21",
+        "excerpt": "601633 — http://finance.eastmoney.com/a/202604213711710446.html",
+        "confidence": 0.62,
+        "evidence_type": "fact"
+      }
+    ],
+    "confidence": {
+      "score": 0.7,
+      "level": "high",
+      "rationale": "置信度受到限制，因为缺少2022年的具体财务数据，只能根据2024年数据进行推断。"
+    }
+  }
+}

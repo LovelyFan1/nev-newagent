@@ -1,0 +1,28 @@
+{
+  "session_id": "session-4d413877264f",
+  "created_at": "2026-04-18T20:28:00.917167+00:00",
+  "updated_at": "2026-04-18T20:28:00.917189+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T20:28:00.917185+00:00",
+      "question": "小鹏汽车值得投资吗",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_stub_xpeng_001",
+          "source_type": "local_document",
+          "source": "offline_demo_stub",
+          "title": "小鹏汽车：运营分析维度说明（离线演示占位）",
+          "url_or_path": "https://www.hkexnews.hk/",
+          "published_at": null,
+          "excerpt": "【离线占位·非实时行情】当本机无法连通东财/新浪等数据源时显示。分析「小鹏汽车」运营应优先依据：港交所披露、公司投资者关系页、乘联会新能源车销量及季报电话会纪要。建议关注维度：交付量及同比、整车毛利率、研发费用率、单车毛利、自由现金流与现金储备；港股代码 09868、美股 ADR 代码 XPEV。请勿将仓库中其他车企（如比亚迪/长城）的本地指标样例当作小鹏本体数据引用；若用户未要求行业对比，不应强行用友商指标推测小鹏。",
+          "confidence": 0.45,
+          "evidence_type": "opinion"
+        }
+      ],
+      "answer_summary": "基于小鹏汽车的运营分析维度，投资决策需谨慎。需要关注交付量、毛利率、研发费用率等关键指标。"
+    }
+  ]
+}

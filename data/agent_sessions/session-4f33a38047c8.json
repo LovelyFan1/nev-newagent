@@ -1,0 +1,94 @@
+{
+  "session_id": "session-4f33a38047c8",
+  "created_at": "2026-04-20T09:06:25.835035+00:00",
+  "updated_at": "2026-04-20T09:06:25.835079+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-20T09:06:25.835065+00:00",
+      "question": "查询比亚迪近一年财报，我要数值",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 营业收入=4240.61亿元；2022年 净利润=166.22亿元；2022年 研发费用=186.54亿元；2022年 经营活动现金流=1408.38亿元；2023年 营业收入=6023.15亿元；2023年 净利润=300.41亿元；2023年 研发费用=395.75亿元；2023年 经营活动现金流=1697.25亿元；2024年 营业收入=7771.02亿元；2024年 净利润=402.54亿元；2024年 研发费用=531.95亿元；2024年 经营活动现金流=1334.54亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 年度销量=186.35万辆；2022年 新能源汽车年度销量=186.35万辆；2022年 单车营收=22.76万元/辆；2023年 年度销量=302.44万辆；2023年 新能源汽车年度销量=302.44万辆；2023年 单车营收=19.92万元/辆；2024年 年度销量=427.21万辆；2024年 新能源汽车年度销量=427.21万辆；2024年 单车营收=18.19万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 被执行案件数量=0件；2022年 失信被执行次数=0次；2022年 股权质押比例=5.87%；2023年 被执行案件数量=0件；2023年 失信被执行次数=0次；2023年 股权质押比例=3.52%；2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=2.16%",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_eastmoney_news",
+          "title": "A股 比亚迪(002594) 相关资讯（东财）",
+          "url_or_path": null,
+          "published_at": "2026-04-20",
+          "excerpt": "002594 — http://finance.eastmoney.com/a/202604203710652881.html",
+          "confidence": 0.62,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "比亚迪(002594.SZ)2月份新能源汽车出口合计10.06万辆",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e5ec7fcf7242ee9790fabad8ad8ab2&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fhkstock%2fggscyd%2f2026-03-02%2fdoc-inhpptqx1681393.shtml&c=12310921032907659702&mkt=en-ww",
+          "published_at": "Sun, 01 Mar 2026 22:28:00 GMT",
+          "excerpt": "比亚迪(002594.SZ)披露2026年2月产销快报，于2026年2月，公司新能源汽车合计产量17.53万辆，合计销量19.02万辆。公司2026年2月出口新能源汽车合计10.06万辆。 公司2026年2月新能源汽车动力电池及储能电池装机总量约为18.773GWh。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "比亚迪（002594）3月2日主力资金净买入33.98亿元",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e5ec7fcf7242ee9790fabad8ad8ab2&url=https%3a%2f%2fstock.stockstar.com%2fRB2026030300007188.shtml%26source%3dbdgst&c=6170066655518730854&mkt=en-ww",
+          "published_at": "Tue, 03 Mar 2026 01:01:00 GMT",
+          "excerpt": "证券之星消息，截至2026年3月2日收盘，比亚迪(002594)报收于96.79元，上涨8.36%，换手率4.12%，成交量143.51万手，成交额135.07亿元 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "已提取「查询比亚迪近一年财报，我要数值」相关数据，供核对参考。"
+    }
+  ]
+}

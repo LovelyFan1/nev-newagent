@@ -1,0 +1,16 @@
+{
+  "session_id": "session-d36cc4ae73ad",
+  "created_at": "2026-04-19T12:44:44.113788+00:00",
+  "updated_at": "2026-04-19T12:44:44.113806+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-19T12:44:44.113803+00:00",
+      "question": "给我看看这个怎么样",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "needs_clarification",
+      "evidence": [],
+      "answer_summary": "缺少企业指向信息，无法进入分析流程。"
+    }
+  ]
+}

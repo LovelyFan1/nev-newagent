@@ -1,0 +1,336 @@
+{
+  "endpoint": "http://127.0.0.1:8001/api/v1/agent/query",
+  "generated_at_utc": "2026-04-19T12:58:06.201091+00:00",
+  "total": 20,
+  "ok": 20,
+  "with_db_cleaned": 18,
+  "avg_evidence": 4.7,
+  "results": [
+    {
+      "question": "比亚迪汽车最近一年的经营情况怎么样",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-85df492e7df6",
+      "evidence_count": 5,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "比亚迪汽车在过去一年里经营状况不错。公司营业收入达到7771.02亿元，净利润高达402.54亿元，显示出强劲的盈利能力。同时，比亚迪在新能源汽车领域持续加大研发投入，达到531.95亿元，显示出公司对创新和可持续发展的重视。在司法合规方面，比亚迪也表现良好，没有被执行案件和失信记录，股权质押比例也相对较低。",
+      "error": null
+    },
+    {
+      "question": "比亚迪股份有限公司近三年整体风险与业绩变化如何",
+      "time_range": "近3年",
+      "status": "completed",
+      "session_id": "session-e8c937474779",
+      "evidence_count": 5,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "比亚迪近三年整体业绩表现亮眼，营收和净利润大幅增长，研发投入不断加大，显示出公司在新能源汽车领域的持续投入和创新能力。同时，公司在司法与合规方面表现良好，股权质押比例逐年降低，风险控制得当。不过，单车营收有所下降，需要关注其盈利能力的变化。",
+      "error": null
+    },
+    {
+      "question": "蔚来汽车企业最近三年的财报情况怎么样",
+      "time_range": "近3年",
+      "status": "completed",
+      "session_id": "session-8bef09d397d1",
+      "evidence_count": 4,
+      "evidence_source_types": [
+        "db_cleaned",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "medium",
+      "answer_preview": "您好，根据最近三年的财务数据，蔚来汽车的营业收入逐年增长，但净利润持续亏损，研发投入也在增加。销量和单车营收都在增长，不过单车营收有所下降。在司法合规方面，蔚来表现良好，没有被执行案件和失信记录。整体来看，蔚来在营收和销量上表现不错，但持续亏损和单车营收下降值得关注。",
+      "error": null
+    },
+    {
+      "question": "蔚来汽车最近一年销量和盈利情况怎么样",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-d0c6fd6c6fe3",
+      "evidence_count": 4,
+      "evidence_source_types": [
+        "db_cleaned",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "high",
+      "answer_preview": "过去一年，蔚来汽车的销量达到了22.19万辆，显示出不错的市场表现。然而，公司在盈利方面遇到了挑战，净利润为负224亿元，这表明公司在成本控制和盈利模式上可能面临问题。",
+      "error": null
+    },
+    {
+      "question": "理想汽车最近一年经营情况怎么样",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-b86f06b79bf2",
+      "evidence_count": 4,
+      "evidence_source_types": [
+        "db_cleaned",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "理想汽车最近一年的经营情况相当不错。他们的营业收入达到了1444.60亿元，净利润为80.45亿元，显示出强劲的盈利能力。研发费用高达111亿元，表明公司在创新和技术投入上的决心。此外，司法合规方面也表现良好，没有被执行案件和失信记录，这为公司的稳定运营提供了保障。",
+      "error": null
+    },
+    {
+      "question": "理想汽车近三年研发投入与销量走势如何",
+      "time_range": "近3年",
+      "status": "completed",
+      "session_id": "session-c02e06d83e27",
+      "evidence_count": 4,
+      "evidence_source_types": [
+        "db_cleaned",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "medium",
+      "answer_preview": "理想汽车在过去三年里，研发投入和销量都呈现出增长趋势。研发费用从2022年的67.80亿元增长到2024年的111.00亿元，销量也从13.32万辆增长到50.05万辆。不过，单车营收从2022年的34.00万元/辆降至2024年的28.87万元/辆。",
+      "error": null
+    },
+    {
+      "question": "小鹏汽车最近一年情况怎么样",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-2ae8b482cdc2",
+      "evidence_count": 5,
+      "evidence_source_types": [
+        "db_cleaned",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "medium",
+      "answer_preview": "小鹏汽车在过去一年里营业收入有所增长，但净利润仍然亏损。研发投入较大，销量保持稳定。公司在司法合规方面表现良好，没有被执行案件和失信记录。股价方面，近期在港股和美股市场都有所波动。整体来看，小鹏汽车在新能源汽车领域持续投入，但盈利能力有待提升。",
+      "error": null
+    },
+    {
+      "question": "小鹏汽车近三年亏损是否在收窄",
+      "time_range": "近3年",
+      "status": "completed",
+      "session_id": "session-744529e807e1",
+      "evidence_count": 5,
+      "evidence_source_types": [
+        "db_cleaned",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "medium",
+      "answer_preview": "小鹏汽车近三年的亏损情况确实在2024年有所改善，亏损额度有所减少，显示出亏损收窄的趋势。不过，亏损收窄的稳定性和持续性还需要进一步观察。",
+      "error": null
+    },
+    {
+      "question": "长城汽车最近一年新能源汽车表现如何",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-85bc8719d40d",
+      "evidence_count": 5,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "medium",
+      "answer_preview": "长城汽车在过去一年中新能源汽车的表现相当亮眼。年度销量达到了123.33万辆，其中新能源汽车销量为32.18万辆，占总销量的26%左右。财务方面，公司营业收入和净利润均表现稳健，研发投入也较为充足。此外，公司在司法合规方面没有出现问题，风险等级为橙色，主要关注点是产销偏差，但整体风险可控。",
+      "error": null
+    },
+    {
+      "question": "长城汽车近三年财务概况怎么样",
+      "time_range": "近3年",
+      "status": "completed",
+      "session_id": "session-379d9295f9a5",
+      "evidence_count": 5,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "medium",
+      "answer_preview": "长城汽车在过去三年里财务表现稳健，营业收入和净利润逐年增长，研发费用也持续增加，显示出公司对创新和研发的重视。同时，产销数据和单车营收均有所提升，新能源汽车销量增长显著。司法合规方面没有发现问题，整体风险等级为橙色，但需关注产销偏差问题。",
+      "error": null
+    },
+    {
+      "question": "吉利汽车最近一年情况怎么样",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-a7a81192d43c",
+      "evidence_count": 6,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "吉利汽车在过去一年里表现不错。财务上，公司营业收入和净利润都有所增长，研发投入也保持在较高水平。销量方面，年度销量和新能源汽车销量都有所提升，单车营收也保持稳定。在司法合规方面，公司没有被执行案件和失信记录，股权质押比例为零。近期股价虽然有所波动，但整体趋势向好。",
+      "error": null
+    },
+    {
+      "question": "特斯拉中国最近一年全球业务概况如何",
+      "time_range": "近1年",
+      "status": "needs_clarification",
+      "session_id": "session-e9bb63fc80e4",
+      "evidence_count": 0,
+      "evidence_source_types": [],
+      "has_db_cleaned": false,
+      "intent_type": "analysis",
+      "risk_level": "unknown",
+      "answer_preview": "我可以分析，但你这句话还没指向具体企业。告诉我企业名称/股票代码，再选个时间范围（近1年或近3年），我就能继续。",
+      "error": null
+    },
+    {
+      "question": "重庆长安汽车最近一年经营情况怎么样",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-e8207aa2946a",
+      "evidence_count": 6,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "重庆长安汽车在过去一年里经营状况不错。公司营业收入达到1597.33亿元，净利润73.21亿元，都有所增长。研发费用投入65.05亿元，显示出公司在创新方面的重视。同时，公司在司法合规方面表现良好，没有被执行案件和失信记录，股权质押比例也为0%。整体来看，公司的经营状况稳健。",
+      "error": null
+    },
+    {
+      "question": "赛力斯汽车最近一年情况怎么样",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-534ded25e531",
+      "evidence_count": 6,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "赛力斯汽车在过去一年里表现不错。财务上，公司实现了1451.76亿元的营业收入和59.46亿元的净利润，研发投入也高达55.86亿元。销量方面，年度销量达到了42.69万辆，新能源汽车销量占比100%，单车营收为34.01万元/辆，显示出较强的市场竞争力。同时，公司在司法和合规方面表现良好，没有被执行案件和失信记录，股权质押比例也为零。",
+      "error": null
+    },
+    {
+      "question": "广汽埃安最近一年产销情况如何",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-5c86cfa6915c",
+      "evidence_count": 6,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "广汽埃安最近一年的产销情况表现不错。2024年全年销量达到了37.50万辆，而且全部都是新能源汽车。每辆车的平均营收接近10万元。从这些数据来看，广汽埃安的市场表现和盈利能力都相当稳健。",
+      "error": null
+    },
+    {
+      "question": "上汽通用五菱最近一年新能源销量如何",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-6be3dbd3a331",
+      "evidence_count": 6,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "您好，根据我们的数据，上汽通用五菱在过去一年中新能源汽车销量非常出色，达到了123.42万辆，占到年度总销量的绝大部分。这显示了公司在新能源汽车市场的强劲竞争力。",
+      "error": null
+    },
+    {
+      "question": "零跑汽车最近一年经营情况怎么样",
+      "time_range": "近1年",
+      "status": "completed",
+      "session_id": "session-829e8cde1b7d",
+      "evidence_count": 6,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "medium",
+      "answer_preview": "零跑汽车在过去一年里，虽然营业收入达到了321.60亿元，但净利润出现了28.20亿元的亏损。研发费用高达29.00亿元，显示公司在技术创新上投入巨大。销量方面表现稳定，年度销量达到29.37万辆，单车营收10.95万元/辆。在司法与合规方面，零跑汽车表现良好，没有股权质押，被执行案件数量和失信被执行次数都很低。",
+      "error": null
+    },
+    {
+      "question": "极氪汽车近三年收入与销量变化如何",
+      "time_range": "近3年",
+      "status": "completed",
+      "session_id": "session-a89386c17541",
+      "evidence_count": 6,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "medium",
+      "answer_preview": "极氪汽车近三年的收入和销量都在增长，从2022年的317.87亿元和7.17万辆，增长到2024年的759亿元和22.21万辆。不过，尽管收入增加，极氪汽车的净利润却持续亏损，从2022年的-76.55亿元增加到2024年的-11.34亿元。这表明公司在扩大市场份额的同时，盈利能力还有待提高。",
+      "error": null
+    },
+    {
+      "question": "吉利汽车近三年营收与利润走势如何",
+      "time_range": "近3年",
+      "status": "completed",
+      "session_id": "session-f9a3dfbee602",
+      "evidence_count": 6,
+      "evidence_source_types": [
+        "db_cleaned",
+        "local_indicator",
+        "web"
+      ],
+      "has_db_cleaned": true,
+      "intent_type": "analysis",
+      "risk_level": "low",
+      "answer_preview": "从近三年的数据来看，吉利汽车的营收和利润都在稳步增长，研发费用也逐年增加，显示出公司对创新和研发的重视。同时，吉利汽车在司法和合规方面表现良好，没有失信记录，股权质押比例为零，说明公司财务状况稳健。",
+      "error": null
+    },
+    {
+      "question": "特斯拉中国近三年营收与利润规模如何",
+      "time_range": "近3年",
+      "status": "needs_clarification",
+      "session_id": "session-93a3d76e0bd6",
+      "evidence_count": 0,
+      "evidence_source_types": [],
+      "has_db_cleaned": false,
+      "intent_type": "analysis",
+      "risk_level": "unknown",
+      "answer_preview": "我可以分析，但你这句话还没指向具体企业。告诉我企业名称/股票代码，再选个时间范围（近1年或近3年），我就能继续。",
+      "error": null
+    }
+  ]
+}

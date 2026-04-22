@@ -1,0 +1,157 @@
+{
+  "session_id": "session-149348fc1fd8",
+  "created_at": "2026-04-18T20:44:01.309464+00:00",
+  "updated_at": "2026-04-18T20:57:46.745467+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T20:44:01.309480+00:00",
+      "question": "小鹏汽车近3年运营情况",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_stub_xpeng_001",
+          "source_type": "local_document",
+          "source": "offline_demo_stub",
+          "title": "小鹏汽车：近3年运营情况——公开信息下的分析框架（系统策略证据）",
+          "url_or_path": "https://www.hkexnews.hk/",
+          "published_at": null,
+          "excerpt": "【系统策略·非实时数值】当 AkShare/东财接口因网络不可达而未返回 ev_ak_* 行情摘录时仍须作答：请按「近3年」时间轴组织回答（以最近三个完整财年及滚动季度为参照），围绕港交所及公司披露可核对的运营维度展开，不得编造具体金额与精确百分比。应覆盖：①交付量与同比趋势；②营收与汽车销售收入结构；③整车毛利率/综合毛利率变化；④研发开支与占收入比；⑤经营现金流与现金储备；⑥销售网络与产能表述。信息来源：港交所披露、公司 IR（中英文）、业绩会纪要、乘联会销量。港股 09868、美股 XPEV。要求：用分点结构化说明「应看什么、如何解读趋势」，避免仅用「没有数据」「无法分析」收尾；若同批证据中出现 ev_ak_*，须优先引用其中的日期/价量字段。禁止用仓库内其他车企本地指标 JSON 代替小鹏本体。",
+          "confidence": 0.58,
+          "evidence_type": "opinion"
+        }
+      ],
+      "answer_summary": "小鹏汽车近3年的运营情况分析显示，公司在交付量、营收、毛利率、研发开支等方面均有所发展，但具体数值需查阅公司公告核对。"
+    },
+    {
+      "timestamp": "2026-04-18T20:56:14.412109+00:00",
+      "question": "比亚迪近三年运营情况",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "比亚迪2025年营收突破8000亿元，整车出口翻倍，首次突破100万辆",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3efe59fab4a2a825a28bd0556397c&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260327A07AEG00&c=14859078025702010285&mkt=en-ww",
+          "published_at": "Fri, 27 Mar 2026 14:32:00 GMT",
+          "excerpt": "尽管行业竞争白热化、高额研发投入短期压制利润，比亚迪依旧牢牢稳固汽车主业基本盘，营收规模再创历史新高，销量维持全球新能源冠军宝座。 比亚迪于3月27日发布2025年全年经审核业绩： 全年实现营业额8,039.6亿元，同比增长约3.5%，首度突破8,000亿元关口 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "登陆日本第三年，比亚迪陷入苦战？",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3efe59fab4a2a825a28bd0556397c&url=https%3a%2f%2fview.inews.qq.com%2fa%2f20260311A078JF00&c=11275697611963362920&mkt=en-ww",
+          "published_at": "Wed, 11 Mar 2026 12:01:00 GMT",
+          "excerpt": "2026年春天，比亚迪乘用车迎来了登陆日本的第三个年头。过去三年中，这个中国新能源巨头在日本收获了稳健的发展，今年夏天，专为日本市场打造的轻型车“海獭”也即将面世。然而，它也正面临前所未有的挑战。 BYD AUTO东名横滨店外观。图自比亚迪日本 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "比亚迪近三年运营情况显示公司营收增长，销量维持全球新能源冠军宝座，面临国际市场挑战。"
+    },
+    {
+      "timestamp": "2026-04-18T20:56:40.744290+00:00",
+      "question": "小米汽车近一年运营情况",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "新一代SU7刚发布，小米股价暴跌近10%，啥情况？",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3f000cf214b18bcd84d2368c80a5b&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fs%2f2026-03-20%2fdoc-inhrrvns3922447.shtml%3fr%3d0&c=13033730019475605361&mkt=en-ww",
+          "published_at": "Fri, 20 Mar 2026 12:13:00 GMT",
+          "excerpt": "新一代小米SU7，终于在千呼万唤中发布了。 昨晚，在台下王传福、何小鹏、李想等半个车圈CEO的注视下，雷军正式发布了新一 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "小米交了一份漂亮的成绩单，为何资本市场不买帐？",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3f000cf214b18bcd84d2368c80a5b&url=https%3a%2f%2fwww.sohu.com%2fa%2f1008486858_122014422&c=10947984974686722094&mkt=en-ww",
+          "published_at": "Sat, 11 Apr 2026 20:47:00 GMT",
+          "excerpt": "2026年3月，小米集团（1810.HK）发布了2025年全年业绩报告。报告显示，小米全年总收入4573亿元，同比增长25%；经调整净利润392亿元，同比增长43.8%；备受瞩目的智能电动汽车业务首次实现年度盈利，收入突破千亿大关。 截至3月31日，小米股价报收31.76港元，较2025年6月触及的61.46港元高点接",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "小米汽车近一年运营情况良好，智能电动汽车业务首次实现年度盈利，收入突破千亿大关。但股价表现不佳，较去年高点下跌近50%。"
+    },
+    {
+      "timestamp": "2026-04-18T20:57:46.745457+00:00",
+      "question": "理想汽车预测未来三年情况",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "李想考虑回购部分理想汽车港股市场股份",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3f041b8a6495ab6304a76231363b8&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-03-11%2fdoc-inhqrfcr5534186.shtml&c=2673195513058666775&mkt=en-ww",
+          "published_at": "Wed, 11 Mar 2026 09:15:00 GMT",
+          "excerpt": "近期的理想汽车并不好过。2026年开年以来，公司多位中高层出走，包括前第二产品线负责人张骁、前基座模型负责人陈伟、前智驾负责人郎咸朋、前Soc负责人秦东等。《一见Auto》获悉，智能驾驶产品负责人韩龄也已于3月9日正式离职。除秦东外，其他几位都是 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "理想汽车大手笔回购 年销量缩水超9万辆，信心在哪？",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3f041b8a6495ab6304a76231363b8&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260326A03QBL00&c=11982345330541728755&mkt=en-ww",
+          "published_at": "Thu, 26 Mar 2026 02:57:00 GMT",
+          "excerpt": "今年2月，理想i6销量1.6万辆，为理想汽车现有谱系中销量最高，是理想L6销量的三倍。 当然，2026年的理想汽车并不会ALL in纯电，据悉，全新理想L9将于二季度上市，下半年，理想汽车将推出纯电旗舰SUV——理想i9。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "理想汽车近期面临管理层变动和销量下滑的双重挑战，未来三年的发展充满不确定性。"
+    }
+  ]
+}

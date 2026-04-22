@@ -1,0 +1,72 @@
+{
+  "session_id": "session-db4d4b0ac586",
+  "created_at": "2026-04-19T12:49:20.808609+00:00",
+  "updated_at": "2026-04-19T12:49:20.808657+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-19T12:49:20.808651+00:00",
+      "question": "请给出比亚迪近1年的风控与投资建议报告",
+      "time_range": "近1年",
+      "output_mode": "report",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-19",
+          "excerpt": "2024年 营业收入=7771.02亿元；2024年 净利润=402.54亿元；2024年 研发费用=531.95亿元；2024年 经营活动现金流=1334.54亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-19",
+          "excerpt": "2024年 年度销量=427.21万辆；2024年 新能源汽车年度销量=427.21万辆；2024年 单车营收=18.19万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-19",
+          "excerpt": "2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=2.16%",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-19",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "投资者版报告"
+    }
+  ]
+}

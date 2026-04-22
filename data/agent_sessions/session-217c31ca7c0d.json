@@ -1,0 +1,50 @@
+{
+  "session_id": "session-217c31ca7c0d",
+  "created_at": "2026-04-21T13:38:14.916864+00:00",
+  "updated_at": "2026-04-21T13:38:14.916879+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-21T13:38:14.916876+00:00",
+      "question": "上汽集团去年的总资产",
+      "time_range": "LAST_YEAR",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "富奥股份 指标摘要",
+          "url_or_path": "local://indicators/000030.SZ_2022-12-31.json",
+          "published_at": "2022-12-31",
+          "excerpt": "富奥股份 综合评分 N/A，风险等级 YELLOW，关注项: 新能源转型落后行业。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "潍柴动力 指标摘要",
+          "url_or_path": "local://indicators/000338.SZ_2022-12-31.json",
+          "published_at": "2022-12-31",
+          "excerpt": "潍柴动力 综合评分 N/A，风险等级 YELLOW，关注项: 新能源转型落后行业。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_eastmoney_news",
+          "title": "A股 上汽集团(600104) 相关资讯（东财）",
+          "url_or_path": null,
+          "published_at": "2026-04-21",
+          "excerpt": "600104 — http://finance.eastmoney.com/a/202604203710339919.html",
+          "confidence": 0.62,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "根据用户请求，需要分析上汽集团去年的总资产情况。由于提供的证据中没有直接关于上汽集团去年总资产的数据，因此无法直接得出结论。"
+    }
+  ]
+}

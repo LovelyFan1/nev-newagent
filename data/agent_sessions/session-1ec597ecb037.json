@@ -1,0 +1,16 @@
+{
+  "session_id": "session-1ec597ecb037",
+  "created_at": "2026-04-18T15:49:05.300612+00:00",
+  "updated_at": "2026-04-18T15:49:05.300631+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T15:49:05.300627+00:00",
+      "question": "比亚迪2024年的净利润是多少？",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为问数场景：已生成可执行 SQL，便于你在数据库中直接复核结果。"
+    }
+  ]
+}

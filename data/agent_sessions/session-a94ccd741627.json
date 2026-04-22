@@ -1,0 +1,361 @@
+{
+  "session_id": "session-a94ccd741627",
+  "created_at": "2026-04-17T18:18:10.517789+00:00",
+  "updated_at": "2026-04-17T18:23:43.192789+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-17T18:18:10.517805+00:00",
+      "question": "请对比比亚迪和理想近1年的风险机会",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "比亚迪，真的会是下一个“恒大”吗？ - 维科号",
+          "url_or_path": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?oc=5",
+          "published_at": "Thu, 05 Jun 2025 07:00:00 GMT",
+          "excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?o",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:18:17.028778+00:00",
+      "question": "请对比比亚迪和理想近1年的风险机会",
+      "time_range": "近1年",
+      "output_mode": "report",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "比亚迪，真的会是下一个“恒大”吗？ - 维科号",
+          "url_or_path": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?oc=5",
+          "published_at": "Thu, 05 Jun 2025 07:00:00 GMT",
+          "excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?o",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:18:20.124135+00:00",
+      "question": "请对比比亚迪和理想近1年的风险机会",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "比亚迪，真的会是下一个“恒大”吗？ - 维科号",
+          "url_or_path": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?oc=5",
+          "published_at": "Thu, 05 Jun 2025 07:00:00 GMT",
+          "excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?o",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:18:30.440174+00:00",
+      "question": "请对比比亚迪和理想近1年的风险机会",
+      "time_range": "近1年",
+      "output_mode": "report",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "比亚迪，真的会是下一个“恒大”吗？ - 维科号",
+          "url_or_path": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?oc=5",
+          "published_at": "Thu, 05 Jun 2025 07:00:00 GMT",
+          "excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?o",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:18:48.336550+00:00",
+      "question": "请对比比亚迪和理想近1年的风险机会",
+      "time_range": "近1年",
+      "output_mode": "report",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "比亚迪，真的会是下一个“恒大”吗？ - 维科号",
+          "url_or_path": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?oc=5",
+          "published_at": "Thu, 05 Jun 2025 07:00:00 GMT",
+          "excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?o",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:18:51.655426+00:00",
+      "question": "请对比比亚迪和理想近1年的风险机会",
+      "time_range": "近1年",
+      "output_mode": "report",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "比亚迪，真的会是下一个“恒大”吗？ - 维科号",
+          "url_or_path": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?oc=5",
+          "published_at": "Thu, 05 Jun 2025 07:00:00 GMT",
+          "excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hdzNkM2ZTb3FmYnFERkFuMnJoQ3BwNy1FWm9UeHdTc2lneENqbUxnd3B3UV9ZeUVFb1g2eXd2N2VkZmZCMW1hTDllcGdIODU5?o",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:19:38.688689+00:00",
+      "question": "比亚迪会有暴雷风险吗",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "联网公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-17",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:20:20.125394+00:00",
+      "question": "小米汽车会暴雷吗",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "联网公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-17",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:20:35.670988+00:00",
+      "question": "小米汽车会暴雷吗",
+      "time_range": "近1年",
+      "output_mode": "report",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "小米汽车“全家福功能”突然爆火出圈，网友：这车买的值！ - 新浪财经",
+          "url_or_path": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxOYXZCdXZPM1pFQXFEVGxFT2ZESjFvUFF4NWhfZGNzOWFLOWdvZ0JROHdVQVBIUkpPZktmU19sNDlLTF9rcmdXWTdYRlFOTUllOWJUMUJlU0lSd2EybWJQcXJqbldvZG9HUU5GMVQ0WUhFRzRRVGh2cE5aRXZ1NnR6NHJoZklpak12ckRwdHNJaGJYSm9ZSld3bzFsdzQxN3ZfM1RSNnNnWl9UMTBZeWJ0V3ZsWG13ZlEtZnRMM0oxVTZEMmdxTURIMlRDZXc3MUZaajYxTkNRNWYyREk0akxGcVlBOGhIWTdfd0htbFhVVXgxLV8yX0Z1MHE4cU5wT0ZnX2tUN2VkRnBPLXZucDZ4RUtrR3dBZ1dwMjM4dGFhblVGMGNSLUptWlFuNV9IbUF2d0ZDdVNNenhyOFJlUFdrVmp6VFI2WldHZzZPbkNHQlIzVzl2R3pVQUY0S2pBQWliRDRVbHRZUjVFQl8tQy01QmtqVFBDbzd4eVd5TlRCR1FRZ0ZBbkEyTkFfTHVMZ25COVNTX2sxbmlrQTE1ZGdydlVLcFlkNTJFcURNd2JFdlZsTFc4bFo5cHJGVS1jVWxNT3VSLTlITWhEQXlaUXVzUUl3T3dkbktmVjlzS0YtSG1KRHRjRjhOVjR1OVQ1N0F1WnNUNnFlbWdCdGJqMmlra1p0aFFRbVllVktSbGxCREl6aVpGUzNrYmVWWUo4MXdMbmRDOTNZRHdLTWhfSGlid2F4cFpqWm5wMWhDaUdhTS1yY2I5SlI0Q1E1OXpuM2tjVDRoSzJvTm1KYXhnVF9QbEkxWlZ1TjhTR0F0d2FR?oc=5",
+          "published_at": "Thu, 16 Apr 2026 17:13:55 GMT",
+          "excerpt": "<a href=\"https://news.google.com/rss/articles/CBMi7gRBVV95cUxOYXZCdXZPM1pFQXFEVGxFT2ZESjFvUFF4NWhfZGNzOWFLOWdvZ0JROHdVQVBIUkpPZktmU19sNDlLTF9rcmdXWTdYRlFOTUllOW",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "雷军成为了差评本身：2025，小米汽车到底出了几次轨？ - 车家号",
+          "url_or_path": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1V2YzeHFzOC1IN2pMUThIenN6OFQyWlIyalF2TlNRSGI2SkpOdTdLdVJnME5uTk41VFpGaXVMRFVMVEVWOWFMcjBPcFJtelBJUzlwQ3NGYnVqbzQ?oc=5",
+          "published_at": "Tue, 09 Dec 2025 08:00:00 GMT",
+          "excerpt": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1V2YzeHFzOC1IN2pMUThIenN6OFQyWlIyalF2TlNRSGI2SkpOdTdLdVJnME5uTk41VFpGaXVMRFVMVEVWOWFMcjBPcFJtelBJUz",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-04-17T18:23:43.192779+00:00",
+      "question": "小米汽车会暴雷吗",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "public_news_rss",
+          "title": "联网公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-17",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ]
+    }
+  ]
+}

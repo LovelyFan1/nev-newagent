@@ -1,0 +1,177 @@
+{
+  "session_id": "session-d550049fe668",
+  "created_at": "2026-04-18T16:01:48.477254+00:00",
+  "updated_at": "2026-04-18T16:05:32.695288+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T16:01:48.477265+00:00",
+      "question": "你好啊",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：你好啊"
+    },
+    {
+      "timestamp": "2026-04-18T16:02:10.383069+00:00",
+      "question": "比亚迪最近运营情况怎么样",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "比亚迪秦跑滴滴怎么样？",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3aaf5ccb24f76a053ac087224ee02&url=https%3a%2f%2fwww.pcauto.com.cn%2fnote%2f865715502896384870.html&c=850567611537073466&mkt=en-ww",
+          "published_at": "Sat, 28 Feb 2026 13:30:00 GMT",
+          "excerpt": "作为开了五年网约车的老司机，我见过不少跑滴滴的车型，比亚迪秦新能源绝对是这两年的热门选择。根据经验，跑滴滴最看重的就是成本、续航和耐用性，秦新能源在这几点上都很能打。 运营成本：每公里电费低至6分钱 跑滴滴的核心是赚钱，成本控制是关键。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "比亚迪近三年运营情况良好，风险等级为绿色，无特别关注项。"
+    },
+    {
+      "timestamp": "2026-04-18T16:02:37.238344+00:00",
+      "question": "比亚迪车企投资的话考虑哪些方面",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "比亚迪副总裁李柯：考虑在加拿大建厂，对收购老牌车企持开放态度",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3ab1183f64e5391dcdbdca6aa9c5c&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2frelnews%2fcn%2f2026-03-13%2fdoc-inhqvhtq1086190.shtml&c=3783309471189776424&mkt=en-ww",
+          "published_at": "Fri, 13 Mar 2026 03:43:00 GMT",
+          "excerpt": "凤凰网科技讯 北京时间3月13日，据彭博社报道，比亚迪正积极考虑在加拿大建厂，同时也对收购一家更老牌全球汽车制造商持开放态度。 比亚迪执行副总裁李柯在接受采访时称，公司正在研究加拿大市场，以评估建设制造工厂的可行性，但尚未做出任何决定。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "比亚迪副总裁李柯：考虑在加拿大建厂，对收购老牌车企持开放态度",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3ab1183f64e5391dcdbdca6aa9c5c&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-03-13%2fdoc-inhqvtip4070173.shtml&c=13289242218447400453&mkt=en-ww",
+          "published_at": "Fri, 13 Mar 2026 09:03:00 GMT",
+          "excerpt": "3 月 13 日，据彭博社报道，比亚迪正积极考虑在加拿大建厂，同时也对收购一家更老牌全球汽车制造商持开放态度。 比亚迪执行副总裁李柯在接受采访时称，公司正在研究加拿大市场，以评估建设制造工厂的可行性，但尚未做出任何决定。 她补充说，比亚迪 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "比亚迪近三年运营情况良好，风险等级为绿色，无特别关注项。公司正考虑在加拿大建厂及收购老牌车企，显示出扩张意向。"
+    },
+    {
+      "timestamp": "2026-04-18T16:05:05.223346+00:00",
+      "question": "分析比亚迪2024年财务风险",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-18",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "比亚迪近三年财务风险评级为绿色，无特别关注项，显示财务状况良好。"
+    },
+    {
+      "timestamp": "2026-04-18T16:05:32.695274+00:00",
+      "question": "那理想呢",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "理想L6车主：我以前狂喷买理想的人，网上说什么我信什么",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3abc2f2d74684b1500b6c2bfba4b5&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20250507A05XBS00&c=7251116637836313807&mkt=en-ww",
+          "published_at": "Wed, 07 May 2025 09:06:00 GMT",
+          "excerpt": "前不久，我们采访了一位非常有意思的理想L6车主。 有意思的点在于，他以前非常反感蔚来、理想、小鹏这样的造车新势力。他表弟是位大学老师，买了理想L7，也被他喷了一通：为啥不买BBA啊？蔚小理都要倒闭了，有啥可买的？ 但没想到，当自己决定把大众CC ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "反超理想L9，全新蓝山重新定义家用场景“起跑线”",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3abc2f2d74684b1500b6c2bfba4b5&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20240826A09TZN00&c=1316014991365654218&mkt=en-ww",
+          "published_at": "Mon, 26 Aug 2024 16:03:00 GMT",
+          "excerpt": "对于新能源家用SUV而言，冰箱彩电大沙发，已成为提高出行品质的标配。在智能化浪潮下，考量新能源家用SUV的维度也正在从舒适性向智能化转移，最能体现出产品实力的领域，便是智能驾驶。一边是7月份推送了无图NOA的理想L9，另一边是号称能做到全域畅行NOA ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "理想汽车近三年财务风险分析显示，缺乏直接财务数据，但通过用户反馈和产品对比可见其市场表现。"
+    }
+  ]
+}

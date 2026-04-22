@@ -1,0 +1,16 @@
+{
+  "session_id": "session-7b3aefc72ace",
+  "created_at": "2026-04-21T13:32:24.838307+00:00",
+  "updated_at": "2026-04-21T13:32:24.838321+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-21T13:32:24.838317+00:00",
+      "question": "对比比亚迪、长城汽车、蔚来的营收",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "needs_clarification",
+      "evidence": [],
+      "answer_summary": "结论范围不明确，请先补充时间范围后再生成分析。"
+    }
+  ]
+}

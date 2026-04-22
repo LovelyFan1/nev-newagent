@@ -1,0 +1,104 @@
+{
+  "session_id": "session-1473d103ca2c",
+  "created_at": "2026-04-18T14:30:31.146412+00:00",
+  "updated_at": "2026-04-18T14:31:21.576485+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T14:30:31.146427+00:00",
+      "question": "对蔚来汽车进行一下风险评估",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "蔚来汽车：常态化盈利并不遥远",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3957a732f4b40b3e0109b696ec884&url=https%3a%2f%2fwww.eet-china.com%2fmp%2fa479725.html&c=8780582572240252452&mkt=en-ww",
+          "published_at": "Wed, 11 Mar 2026 06:15:00 GMT",
+          "excerpt": "3月10日，蔚来发布2025年四季度及全年财报，四季度实现经营利润12.5亿元，公司首次季度盈利，现金储备459亿元，环比大幅增长近百亿。虽然四季度盈利在大家的预期内，但美股依然实现了单日超过15%的涨幅，并且在接下来几天有可能创造2026年开年后最高市值。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "知情人士：蔚来汽车获准在中国建设第三家工厂",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3957a732f4b40b3e0109b696ec884&url=https%3a%2f%2fwww.zaobao.com.sg%2frealtime%2fchina%2fstory20240605-3812898&c=9211524983760670721&mkt=en-ww",
+          "published_at": "Tue, 04 Jun 2024 23:46:00 GMT",
+          "excerpt": "路透社引述三名知情人士说，中国电动汽车制造商蔚来汽车已获准在中国建设第三家工厂，这将推动其核定总产能达到100万辆汽车，几乎与竞争对手特斯拉上海工厂的产能持平。 特斯拉上海工厂是该公司全球最大的制造中心，每年可生产110万辆汽车。 据路透社 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "蔚来汽车近期财务状况良好，首次实现季度盈利，现金储备充足，且获准建设第三家工厂，产能有望提升。"
+    },
+    {
+      "timestamp": "2026-04-18T14:31:21.576477+00:00",
+      "question": "对蔚来汽车进行一下风险评估",
+      "time_range": "近1年",
+      "output_mode": "report",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-18",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "投资者版报告"
+    }
+  ]
+}

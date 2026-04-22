@@ -1,0 +1,61 @@
+{
+  "session_id": "session-0823381c33fc",
+  "created_at": "2026-04-20T07:30:48.215264+00:00",
+  "updated_at": "2026-04-20T07:30:48.215294+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-20T07:30:48.215288+00:00",
+      "question": "请问理想汽车近三年财报情况怎么样",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "理想汽车 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#02015",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 营业收入=452.87亿元；2022年 净利润=-20.12亿元；2022年 研发费用=67.80亿元；2022年 经营活动现金流=73.80亿元；2023年 营业收入=1238.51亿元；2023年 净利润=118.09亿元；2023年 研发费用=105.86亿元；2023年 经营活动现金流=506.93亿元；2024年 营业收入=1444.60亿元；2024年 净利润=80.45亿元；2024年 研发费用=111.00亿元；2024年 经营活动现金流=159.33亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "理想汽车 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#02015",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 年度销量=13.32万辆；2022年 新能源汽车年度销量=13.32万辆；2022年 单车营收=34.00万元/辆；2023年 年度销量=37.60万辆；2023年 新能源汽车年度销量=37.60万辆；2023年 单车营收=32.94万元/辆；2024年 年度销量=50.05万辆；2024年 新能源汽车年度销量=50.05万辆；2024年 单车营收=28.87万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "理想汽车 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#02015",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 被执行案件数量=0件；2023年 被执行案件数量=0件；2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=0%",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_hk_daily",
+          "title": "港股 理想汽车(02015) 近期日线摘录",
+          "url_or_path": null,
+          "published_at": "20260420",
+          "excerpt": "date=2026-04-15; open=73.75; high=73.75; low=70.5; close=70.9; volume=11869190.0; amount=845353751.0 | date=2026-04-16; open=70.95; high=72.15; low=70.95; close=71.6; volume=7592709.0; amount=543448944.0 | date=2026-04-17; open=71.6; high=71.9; low=70.4; close=71.45; volume=8171675.0; amount=580386868.0",
+          "confidence": 0.68,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "理想汽车近三年的财务状况显示营业收入和净利润显著增长，研发投入持续增加，现金流表现良好。"
+    }
+  ]
+}

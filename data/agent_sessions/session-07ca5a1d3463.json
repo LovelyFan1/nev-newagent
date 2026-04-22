@@ -1,0 +1,39 @@
+{
+  "session_id": "session-07ca5a1d3463",
+  "created_at": "2026-04-18T20:40:56.874716+00:00",
+  "updated_at": "2026-04-18T20:40:56.874734+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T20:40:56.874731+00:00",
+      "question": "小鹏汽车近3年运营情况",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_hk_daily",
+          "title": "港股 小鹏汽车(09868) 近期日线摘录",
+          "url_or_path": null,
+          "published_at": "20260419",
+          "excerpt": "date=2026-04-15; open=69.5; high=69.6; low=67.45; close=67.65; volume=14101343.0; amount=958226753.0 | date=2026-04-16; open=68.4; high=70.7; low=68.35; close=70.0; volume=20247086.0; amount=1409900326.0 | date=2026-04-17; open=70.6; high=70.9; low=68.95; close=69.7; volume=10003041.0; amount=696194191.0",
+          "confidence": 0.68,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_002",
+          "source_type": "web",
+          "source": "akshare_us_daily",
+          "title": "美股 小鹏汽车(ADR)(XPEV) 近期日线摘录",
+          "url_or_path": null,
+          "published_at": "20260419",
+          "excerpt": "date=2026-04-15 00:00:00; open=17.31; high=17.7599; low=17.22; close=17.66; volume=6689528.0 | date=2026-04-16 00:00:00; open=17.92; high=18.49; low=17.61; close=18.25; volume=6909952.0 | date=2026-04-17 00:00:00; open=18.19; high=18.355; low=17.9675; close=18.1; volume=5609680.0",
+          "confidence": 0.65,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "小鹏汽车近3年运营情况分析显示，公司股价和交易量波动较大，但缺少内部财务和管理数据，无法全面评估运营状况。"
+    }
+  ]
+}

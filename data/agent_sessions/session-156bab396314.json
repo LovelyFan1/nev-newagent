@@ -1,0 +1,212 @@
+{
+  "session_id": "session-156bab396314",
+  "created_at": "2026-04-18T11:26:47.685621+00:00",
+  "updated_at": "2026-04-18T12:19:26.787226+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T11:26:47.685634+00:00",
+      "question": "小米汽车最近怎么样呢",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-18",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "近1年内，小米汽车作为新兴企业，在风险和信用方面没有详细的公开数据。根据本地指标数据，小米汽车尚未有明确的评分和风险等级，因此无法直接评估其运营状况。"
+    },
+    {
+      "timestamp": "2026-04-18T11:28:00.573108+00:00",
+      "question": "小鹏汽车值得投资吗",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "玛莎拉蒂母公司Stellantis接洽小米小鹏投资？能双赢吗",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e36ab6f2ac49f7a318ab856bf34658&url=https%3a%2f%2ffinance.sina.com.cn%2fcj%2f2026-03-15%2fdoc-inhrasck6455519.shtml&c=8600009863739506483&mkt=en-ww",
+          "published_at": "Sun, 15 Mar 2026 03:30:00 GMT",
+          "excerpt": "一张“速通”欧洲的船票，可能已经被摆在了小米小鹏面前。 近日，据外媒报道，Stellantis正在与小米小鹏接洽，以寻求这两家造车新势力对其欧洲业务进行投资。据悉，潜在合作事项包括了向中国车企出售玛莎拉蒂等品牌的部分股权、开放欧洲产能。 目前 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "存货激增、销量腰斩、毛利率连降，小鹏汽车真的迎来盈利拐点了吗？",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e36ab6f2ac49f7a318ab856bf34658&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-04-03%2fdoc-inhtfkwu0254012.shtml&c=12889036728988047040&mkt=en-ww",
+          "published_at": "Fri, 03 Apr 2026 10:24:00 GMT",
+          "excerpt": "3月20日，小鹏汽车公布了2025年年度业绩。在2025年实现收入767亿元，同比增加了88%，归母净利润-11亿元，同比减亏80%。在2025年 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "小鹏汽车在2025年收入增长显著，但净利润仍为负，存货和销量存在问题。"
+    },
+    {
+      "timestamp": "2026-04-18T11:28:33.387377+00:00",
+      "question": "小鹏汽车最近的舆情怎么样",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "26款小鹏G7怎么样，能让人得到新鲜感吗？值得选吗？",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e36ad96e22445fa3dcb7aa30d3e9c5&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260126A03TCH00&c=18255514305019241157&mkt=en-ww",
+          "published_at": "Mon, 26 Jan 2026 06:13:00 GMT",
+          "excerpt": "新能源汽车时代已经全面到来，市面上各种车型出现严重的同质化现象，所以消费者总希望自己购买的车型拥有足够优秀的个性化气息。在我的印象中，小鹏汽车旗下的车型，一向以个性、智能和运动闻名。正好前段时间小鹏汽车推出了2026款小鹏G7，我们来看看 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "何小鹏：将来的汽车其实就是一个智能体",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e36ad96e22445fa3dcb7aa30d3e9c5&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-03-07%2fdoc-inhqeric8259562.shtml&c=17214208814515132226&mkt=en-ww",
+          "published_at": "Sat, 07 Mar 2026 14:09:00 GMT",
+          "excerpt": "2026年全国两会期间，全国人大代表、小鹏汽车董事长兼CEO何小鹏在接受澎湃新闻记者专访时指出，人工智能正在从改变数字世界走向改变规模更为庞大的现实物理世界，并将深刻影响未来产业形态。 何小鹏表示，今年政府工作报告中提出的“智能经济”给他 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "小鹏汽车近期舆情显示品牌以个性化、智能化和运动性著称，同时公司高层强调智能经济的重要性。"
+    },
+    {
+      "timestamp": "2026-04-18T12:19:26.787207+00:00",
+      "question": "你好呀",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "《你好呀我的橘子恋人》定档520 梁靖康孙千演绎“人机之恋”",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e376c46b8d458083de8eaf53381ab1&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20220516A02N7000&c=2187425778231559371&mkt=en-ww",
+          "published_at": "Mon, 16 May 2022 02:57:00 GMT",
+          "excerpt": "《你好呀我的橘子恋人》讲述了热爱发明的杨善善在机缘巧合下，不得不假扮成机器人星期五，与患有肢体接触障碍的IMU总裁陆森一同生活，从一开始的乌龙不断到真心陪伴，两人在朝夕相处与斗智斗勇中，逐渐打开彼此心扉，相互治愈，探寻人与人之间的联系与信任，最终收获爱与成长的爱情故事。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "《你好呀，我的橘子恋人》被差评刷屏，观众差评理由出奇一致",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e376c46b8d458083de8eaf53381ab1&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20220521A04TY100&c=1951880336392827220&mkt=en-ww",
+          "published_at": "Sat, 21 May 2022 04:24:00 GMT",
+          "excerpt": "甜宠剧一直都是剧集市场里的大热门，甜度爆棚的剧情可以满足观众对爱情的幻想，今年《余生，请多指教》播出后就迎来大爆。 不仅是因为肖战、杨紫的号召力强大，还是因为剧情甜蜜、温情又治愈，最后有情人终成眷属的完美大结局看得观众意犹未尽。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "问题焦点：你好呀。综合本地指标与联网信息，短期风险中等、机会偏结构性（任务类型=enterprise，调度Agent=credit,risk,investment,industry）。"
+    }
+  ]
+}

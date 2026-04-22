@@ -1,0 +1,54 @@
+{
+  "stock_code": "LI",
+  "enterprise_name": "理想汽车",
+  "report_date": "2024-09-30",
+  "data_quality": {
+    "completeness": 1.0,
+    "missing_fields": [],
+    "unit_warnings": [
+      "execution_amount: 初始假设为万元单位，max=200000000",
+      "execution_amount: ['长城汽车', '某高风险车企']被执行净资产比异常高 (['12.50%', '40000.00%'])，原始数据可能为元单位(非万元)，已自动校正"
+    ],
+    "data_warnings": [
+      "execution_amount: 初始假设为万元单位，max=200000000",
+      "execution_amount: ['长城汽车', '某高风险车企']被执行净资产比异常高 (['12.50%', '40000.00%'])，原始数据可能为元单位(非万元)，已自动校正"
+    ]
+  },
+  "indicators": {
+    "financial_health": {
+      "current_ratio": 1.6,
+      "quick_ratio": 1.3,
+      "cashflow_coverage": 0.3,
+      "debt_ebitda_ratio": 0.38,
+      "roe": "12.14%",
+      "operating_profit_margin": "8.0%",
+      "asset_turnover": 0.91,
+      "inventory_turnover": 5.93,
+      "receivables_turnover": 11.11
+    },
+    "industry_position": {
+      "nev_penetration": "100.0%",
+      "nev_gap": 65.0,
+      "sales_deviation_rate": 0.058,
+      "revenue_per_vehicle": "19万元"
+    },
+    "legal_risk": {
+      "execution_ratio": "0.0%",
+      "dishonest_count": 0,
+      "commercial_paper_default": 0
+    },
+    "operation": {
+      "rd_capitalization_ratio": "0.0%",
+      "free_cashflow": 50.0,
+      "guarantee_ratio": "0.0%",
+      "recall_density": 0.19
+    }
+  },
+  "overall": {
+    "risk_level_color": "GREEN",
+    "risk_level_grade": "A",
+    "confidence": 1.0,
+    "key_warnings": [],
+    "calculation_notes": "基于100%完整度数据。折旧使用capex×0.5近似，净利润使用营业利润×0.85近似。"
+  }
+}

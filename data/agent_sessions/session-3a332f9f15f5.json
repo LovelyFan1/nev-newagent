@@ -1,0 +1,72 @@
+{
+  "session_id": "session-3a332f9f15f5",
+  "created_at": "2026-04-21T13:38:48.046860+00:00",
+  "updated_at": "2026-04-21T13:38:48.046877+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-21T13:38:48.046874+00:00",
+      "question": "比亚迪的流动比率和速动比率",
+      "time_range": "LAST_3_YEARS",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-21",
+          "excerpt": "2024年 营业收入=7771.02亿元；2024年 净利润=402.54亿元；2024年 研发费用=531.95亿元；2024年 经营活动现金流=1334.54亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-21",
+          "excerpt": "2024年 年度销量=427.21万辆；2024年 新能源汽车年度销量=427.21万辆；2024年 单车营收=18.19万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-21",
+          "excerpt": "2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=2.16%",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_eastmoney_news",
+          "title": "A股 比亚迪(002594) 相关资讯（东财）",
+          "url_or_path": null,
+          "published_at": "2026-04-21",
+          "excerpt": "002594 — http://finance.eastmoney.com/a/202604203710652881.html",
+          "confidence": 0.62,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "根据提供的财务数据，无法直接计算比亚迪的流动比率和速动比率，因为缺少流动资产和流动负债的具体数值。"
+    }
+  ]
+}

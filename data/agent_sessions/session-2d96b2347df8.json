@@ -1,0 +1,70 @@
+{
+  "session_id": "session-2d96b2347df8",
+  "created_at": "2026-04-18T14:48:01.669439+00:00",
+  "updated_at": "2026-04-18T14:48:17.975086+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T14:48:01.669488+00:00",
+      "question": "哈哈哈",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "needs_clarification",
+      "evidence": [],
+      "answer_summary": "结论范围不明确，请先补充时间范围后再生成分析。"
+    },
+    {
+      "timestamp": "2026-04-18T14:48:17.975077+00:00",
+      "question": "哈哈哈",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "原创 马頔要退五哈通告费",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e399a4ab2c4d38b462b29539d56aab&url=https%3a%2f%2fwww.sohu.com%2fa%2f1011388992_122654976&c=2787989378919817512&mkt=en-ww",
+          "published_at": "Sat, 18 Apr 2026 06:03:00 GMT",
+          "excerpt": "说起来，这已经不是马頔第一次在《五哈》里“喊着退钱”了。此前录制中，他被安排吃臭芥菜吃到呕吐、在零下阿勒泰玩抓饭反刍、高空挑战时吓得当场喊爸，每一次都哀嚎着“不想录了”，却每一次都为了通告费咬牙坚持，主打一个“嘴上喊退钱，身体很诚实”。就连这次被调侃“穿肉色秋衣像行走的反面穿搭教材”，他也只是嘴上抗拒，最后还是乖乖完成",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "从“哈哈”到“哈哈哈哈哈”：语言的通货膨胀、贬值与社交表演",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e399a4ab2c4d38b462b29539d56aab&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20221111A06DQN00&c=12119593561538683738&mkt=en-ww",
+          "published_at": "Fri, 11 Nov 2022 09:00:00 GMT",
+          "excerpt": "在社交媒体时代，对于规范的理性表达和形象的情绪表达，人们更倾向于后者。在青年群体中随处可见的语言贬值现象，能部分体现社交媒体时代语言变迁，也可从此窥见青年群体在社交媒体中的“表演”。 社会学家李安宅在其著作《论语言的通货膨胀》中指出 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "近一年内，比亚迪和长城汽车在信用和风险方面表现不同，比亚迪风险等级为绿色，而长城汽车为橙色，存在产销严重偏差问题。"
+    }
+  ]
+}

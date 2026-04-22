@@ -1,0 +1,154 @@
+{
+  "session_id": "session-512c65669f82",
+  "created_at": "2026-04-18T14:10:40.212716+00:00",
+  "updated_at": "2026-04-18T14:12:41.958061+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T14:10:40.212730+00:00",
+      "question": "你好呀",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：你好呀"
+    },
+    {
+      "timestamp": "2026-04-18T14:10:56.014675+00:00",
+      "question": "看一下小鹏汽车最近财报",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "needs_clarification",
+      "evidence": [],
+      "answer_summary": "结论范围不明确，请先补充时间范围后再生成分析。"
+    },
+    {
+      "timestamp": "2026-04-18T14:11:09.692216+00:00",
+      "question": "看一下小鹏汽车最近财报",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "小鹏汽车2025年财报发布",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e390f3910343539fba73f9827f5f04&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-03-20%2fdoc-inhrrvnp7962706.shtml&c=5386614566083118655&mkt=en-ww",
+          "published_at": "Fri, 20 Mar 2026 12:35:00 GMT",
+          "excerpt": "小鹏汽车终于也赚钱了！电动知家消息，今日下午小鹏汽车发布2025年第四季度及全年财报，总体表现亮眼，不但首次实现单 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "盈利了！小鹏汽车第四季度财报出炉",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e390f3910343539fba73f9827f5f04&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-03-23%2fdoc-inhrwuhf5863509.shtml&c=12716534603598261539&mkt=en-ww",
+          "published_at": "Sun, 22 Mar 2026 17:01:00 GMT",
+          "excerpt": "3月20日，小鹏汽车发布2025年第四季度以及2025年全年财报。财报显示，2025年第四季度，小鹏汽车营收为222.5亿元，同比增长38.2% ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "小鹏汽车在2025年的财报显示了积极的财务表现，第四季度营收同比增长38.2%，首次实现盈利。"
+    },
+    {
+      "timestamp": "2026-04-18T14:11:36.534731+00:00",
+      "question": "小米汽车最近财报如何",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-18",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "小米汽车最近财报分析显示，由于缺乏具体的财报数据和公开信息，无法提供确切的财务表现分析。"
+    },
+    {
+      "timestamp": "2026-04-18T14:12:41.958052+00:00",
+      "question": "对比一下特斯拉和比亚迪的风险",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-18",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "在对比特斯拉和比亚迪的风险时，由于缺乏特斯拉的详细风险数据，我们只能基于比亚迪的本地指标数据进行分析。比亚迪的风险等级为绿色，表示风险较低。"
+    }
+  ]
+}

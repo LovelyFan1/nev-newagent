@@ -1,0 +1,54 @@
+{
+  "stock_code": "002594",
+  "enterprise_name": "比亚迪",
+  "report_date": "2024-09-30",
+  "data_quality": {
+    "completeness": 1.0,
+    "missing_fields": [],
+    "unit_warnings": [
+      "execution_amount: 初始假设为万元单位，max=200000000",
+      "execution_amount: ['长城汽车', '某高风险车企']被执行净资产比异常高 (['12.50%', '40000.00%'])，原始数据可能为元单位(非万元)，已自动校正"
+    ],
+    "data_warnings": [
+      "execution_amount: 初始假设为万元单位，max=200000000",
+      "execution_amount: ['长城汽车', '某高风险车企']被执行净资产比异常高 (['12.50%', '40000.00%'])，原始数据可能为元单位(非万元)，已自动校正"
+    ]
+  },
+  "indicators": {
+    "financial_health": {
+      "current_ratio": 1.14,
+      "quick_ratio": 0.8,
+      "cashflow_coverage": 0.129,
+      "debt_ebitda_ratio": 0.7,
+      "roe": "21.25%",
+      "operating_profit_margin": "7.0%",
+      "asset_turnover": 0.77,
+      "inventory_turnover": 3.64,
+      "receivables_turnover": 9.09
+    },
+    "industry_position": {
+      "nev_penetration": "100.0%",
+      "nev_gap": 65.0,
+      "sales_deviation_rate": 0.034,
+      "revenue_per_vehicle": "17万元"
+    },
+    "legal_risk": {
+      "execution_ratio": "0.0%",
+      "dishonest_count": 0,
+      "commercial_paper_default": 0
+    },
+    "operation": {
+      "rd_capitalization_ratio": "10.0%",
+      "free_cashflow": 150.0,
+      "guarantee_ratio": "6.67%",
+      "recall_density": 0.17
+    }
+  },
+  "overall": {
+    "risk_level_color": "GREEN",
+    "risk_level_grade": "A",
+    "confidence": 1.0,
+    "key_warnings": [],
+    "calculation_notes": "基于100%完整度数据。折旧使用capex×0.5近似，净利润使用营业利润×0.85近似。 注意：营收含部分手机业务，单车营收为近似值。"
+  }
+}

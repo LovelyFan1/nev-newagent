@@ -1,0 +1,16 @@
+{
+  "session_id": "session-22879a064fef",
+  "created_at": "2026-04-18T20:36:54.043010+00:00",
+  "updated_at": "2026-04-18T20:36:54.043023+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T20:36:54.043020+00:00",
+      "question": "能讲讲吗",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：能讲讲吗"
+    }
+  ]
+}

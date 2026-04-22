@@ -1,0 +1,16 @@
+{
+  "session_id": "session-03c1db5745aa",
+  "created_at": "2026-04-18T15:46:29.741179+00:00",
+  "updated_at": "2026-04-18T15:46:29.741197+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T15:46:29.741194+00:00",
+      "question": "无额欧去哦饿哦",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：无额欧去哦饿哦"
+    }
+  ]
+}

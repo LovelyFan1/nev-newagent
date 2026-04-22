@@ -1,0 +1,83 @@
+{
+  "session_id": "session-89ecd47ffa11",
+  "created_at": "2026-04-21T13:38:01.963349+00:00",
+  "updated_at": "2026-04-21T13:38:01.963368+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-21T13:38:01.963364+00:00",
+      "question": "小米汽车近两年销量",
+      "time_range": "LAST_2_YEARS",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "小米汽车 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#01810",
+          "published_at": "2026-04-21",
+          "excerpt": "2024年 营业收入=328.00亿元；2024年 净利润=-62.00亿元；2024年 研发费用=240.50亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "小米汽车 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#01810",
+          "published_at": "2026-04-21",
+          "excerpt": "2024年 年度销量=13.69万辆；2024年 新能源汽车年度销量=13.69万辆；2024年 单车营收=23.96万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "小米汽车 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#01810",
+          "published_at": "2026-04-21",
+          "excerpt": "2024年 被执行案件数量=0件；2024年 失信被执行次数=0次",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "富奥股份 指标摘要",
+          "url_or_path": "local://indicators/000030.SZ_2022-12-31.json",
+          "published_at": "2022-12-31",
+          "excerpt": "富奥股份 综合评分 N/A，风险等级 YELLOW，关注项: 新能源转型落后行业。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "潍柴动力 指标摘要",
+          "url_or_path": "local://indicators/000338.SZ_2022-12-31.json",
+          "published_at": "2022-12-31",
+          "excerpt": "潍柴动力 综合评分 N/A，风险等级 YELLOW，关注项: 新能源转型落后行业。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-21",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "小米汽车近两年的销量数据显示，2024年年度销量为13.69万辆，均为新能源汽车。"
+    }
+  ]
+}

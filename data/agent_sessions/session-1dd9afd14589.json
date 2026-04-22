@@ -1,0 +1,94 @@
+{
+  "session_id": "session-1dd9afd14589",
+  "created_at": "2026-04-20T09:22:29.850918+00:00",
+  "updated_at": "2026-04-20T09:22:29.850950+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-20T09:22:29.850944+00:00",
+      "question": "比亚迪最近舆情情况则呢么样",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 营业收入=4240.61亿元；2022年 净利润=166.22亿元；2022年 研发费用=186.54亿元；2022年 经营活动现金流=1408.38亿元；2023年 营业收入=6023.15亿元；2023年 净利润=300.41亿元；2023年 研发费用=395.75亿元；2023年 经营活动现金流=1697.25亿元；2024年 营业收入=7771.02亿元；2024年 净利润=402.54亿元；2024年 研发费用=531.95亿元；2024年 经营活动现金流=1334.54亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 年度销量=186.35万辆；2022年 新能源汽车年度销量=186.35万辆；2022年 单车营收=22.76万元/辆；2023年 年度销量=302.44万辆；2023年 新能源汽车年度销量=302.44万辆；2023年 单车营收=19.92万元/辆；2024年 年度销量=427.21万辆；2024年 新能源汽车年度销量=427.21万辆；2024年 单车营收=18.19万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪股份有限公司 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594",
+          "published_at": "2026-04-20",
+          "excerpt": "2022年 被执行案件数量=0件；2022年 失信被执行次数=0次；2022年 股权质押比例=5.87%；2023年 被执行案件数量=0件；2023年 失信被执行次数=0次；2023年 股权质押比例=3.52%；2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=2.16%",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_eastmoney_news",
+          "title": "A股 比亚迪(002594) 相关资讯（东财）",
+          "url_or_path": null,
+          "published_at": "2026-04-20",
+          "excerpt": "002594 — http://finance.eastmoney.com/a/202604203710652881.html",
+          "confidence": 0.62,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "股市必读：比亚迪（002594）3月10日董秘有最新回复",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e5f0471e81499e828faa16977e2283&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2f%25E8%2582%25A1%25E5%25B8%2582%25E5%25BF%2585%25E8%25AF%25BB-%25E6%25AF%2594%25E4%25BA%259A%25E8%25BF%25AA-002594-3%25E6%259C%258810%25E6%2597%25A5%25E8%2591%25A3%25E7%25A7%2598%25E6%259C%2589%25E6%259C%2580%25E6%2596%25B0%25E5%259B%259E%25E5%25A4%258D%2far-AA1XWAce&c=13851650643195009372&mkt=en-ww",
+          "published_at": "Wed, 11 Mar 2026 00:16:00 GMT",
+          "excerpt": "敬请期待！ 投资者： 比亚迪拥有庞大的‘技术鱼塘’和超12万名研发工程师。 在新技术从实验室走向量产的过程中，比亚迪通常会提前多长时间、以何种形式引入关键上下游供应商进行协同开发？ 对于不同层级的供应商，这种技术带动的机制有何不同？",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "比亚迪(002594)重大事项点评：第二代刀片电池、兆瓦闪充引领行业 ...",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e5f0471e81499e828faa16977e2283&url=https%3a%2f%2fauto.hexun.com%2f2026-03-08%2f223628952.html&c=1972100578016291384&mkt=en-ww",
+          "published_at": "Sat, 07 Mar 2026 17:04:00 GMT",
+          "excerpt": "3 月5 日，比亚迪举行比亚迪二代电池暨闪充技术发布会。 评论： 发布第二代刀片电池、兆瓦闪充技术，集中展现公司的领先 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "比亚迪近三年舆情总体正面，财务稳健，销量增长，技术领先，无重大司法与合规问题。"
+    }
+  ]
+}

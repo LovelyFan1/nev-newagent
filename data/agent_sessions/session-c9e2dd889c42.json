@@ -1,0 +1,34 @@
+{
+  "session_id": "session-c9e2dd889c42",
+  "created_at": "2026-04-19T06:56:31.222458+00:00",
+  "updated_at": "2026-04-19T06:56:38.327704+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-19T06:56:31.222468+00:00",
+      "question": "你好呀",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：你好呀"
+    },
+    {
+      "timestamp": "2026-04-19T06:56:34.896022+00:00",
+      "question": "可以可以",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：可以可以"
+    },
+    {
+      "timestamp": "2026-04-19T06:56:38.327694+00:00",
+      "question": "沃德发",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：沃德发"
+    }
+  ]
+}

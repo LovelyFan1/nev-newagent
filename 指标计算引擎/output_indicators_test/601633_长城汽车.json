@@ -1,0 +1,56 @@
+{
+  "stock_code": "601633",
+  "enterprise_name": "长城汽车",
+  "report_date": "2024-09-30",
+  "data_quality": {
+    "completeness": 1.0,
+    "missing_fields": [],
+    "unit_warnings": [
+      "execution_amount: 初始假设为万元单位，max=200000000",
+      "execution_amount: ['长城汽车', '某高风险车企']被执行净资产比异常高 (['12.50%', '40000.00%'])，原始数据可能为元单位(非万元)，已自动校正"
+    ],
+    "data_warnings": [
+      "execution_amount: 初始假设为万元单位，max=200000000",
+      "execution_amount: ['长城汽车', '某高风险车企']被执行净资产比异常高 (['12.50%', '40000.00%'])，原始数据可能为元单位(非万元)，已自动校正"
+    ]
+  },
+  "indicators": {
+    "financial_health": {
+      "current_ratio": 1.09,
+      "quick_ratio": 0.82,
+      "cashflow_coverage": 0.109,
+      "debt_ebitda_ratio": 1.21,
+      "roe": "10.97%",
+      "operating_profit_margin": "6.67%",
+      "asset_turnover": 0.77,
+      "inventory_turnover": 4.14,
+      "receivables_turnover": 7.89
+    },
+    "industry_position": {
+      "nev_penetration": "27.78%",
+      "nev_gap": -7.22,
+      "sales_deviation_rate": 0.333,
+      "revenue_per_vehicle": "16万元"
+    },
+    "legal_risk": {
+      "execution_ratio": "0.0013%",
+      "dishonest_count": 0,
+      "commercial_paper_default": 0
+    },
+    "operation": {
+      "rd_capitalization_ratio": "12.5%",
+      "free_cashflow": 40.0,
+      "guarantee_ratio": "6.25%",
+      "recall_density": 2.22
+    }
+  },
+  "overall": {
+    "risk_level_color": "ORANGE",
+    "risk_level_grade": "C",
+    "confidence": 1.0,
+    "key_warnings": [
+      "产销严重偏差(库存积压)"
+    ],
+    "calculation_notes": "基于100%完整度数据。折旧使用capex×0.5近似，净利润使用营业利润×0.85近似。"
+  }
+}

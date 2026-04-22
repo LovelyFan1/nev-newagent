@@ -1,0 +1,110 @@
+{
+  "case_index": 6,
+  "description": "司法数据加载",
+  "query": "比亚迪诉讼风险",
+  "status_code": 200,
+  "success": true,
+  "error_message": "",
+  "response": {
+    "status": "completed",
+    "session_id": "session-0ae3b891ebf3",
+    "clarification": {
+      "required": false,
+      "questions": []
+    },
+    "answer": {
+      "summary": "根据最近三年的财务和司法合规数据，比亚迪股份有限公司的诉讼风险较低。公司财务稳健，司法记录显示无被执行案件和失信记录，股权质押比例较低。",
+      "user_facing_reply": "您好，根据分析比亚迪过去三年的数据，诉讼风险看起来相对较低。公司没有被执行案件和失信记录，财务状况良好，研发投入持续增加，这些都显示了公司在合规和风险管理方面的稳健。当然，持续关注公司的司法动态和市场变化是必要的。",
+      "intent_type": "analysis",
+      "final_decision": null,
+      "decision_confidence": null,
+      "decision_conditions": [],
+      "key_findings": [
+        "比亚迪股份有限公司财务指标稳健，净利润和现金流表现良好。",
+        "公司司法记录显示无被执行案件和失信记录。",
+        "股权质押比例较低，表明公司财务风险控制较好。"
+      ],
+      "risk_level": "low",
+      "recommendations": [
+        "继续监控比亚迪的财务和司法合规动态。",
+        "关注行业法规变化，评估对比亚迪可能的影响。"
+      ],
+      "traceable_conclusions": [
+        {
+          "conclusion": "比亚迪股份有限公司2024年无被执行案件和失信记录，表明诉讼风险较低。",
+          "evidence_refs": [
+            "ev_db_003"
+          ]
+        },
+        {
+          "conclusion": "比亚迪股份有限公司股权质押比例较低，显示公司财务风险控制较好。",
+          "evidence_refs": [
+            "ev_db_003"
+          ]
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "evidence_id": "ev_db_001",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 财务指标摘录（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 营业收入=7771.02亿元；2024年 净利润=402.54亿元；2024年 研发费用=531.95亿元；2024年 经营活动现金流=1334.54亿元",
+        "confidence": 0.92,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_db_002",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 产销与单车指标（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 年度销量=427.21万辆；2024年 新能源汽车年度销量=427.21万辆；2024年 单车营收=18.19万元/辆",
+        "confidence": 0.9,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_db_003",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 司法与合规摘录（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=2.16%",
+        "confidence": 0.85,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_local_001",
+        "source_type": "local_indicator",
+        "source": "indicator_service",
+        "title": "比亚迪 指标摘要",
+        "url_or_path": "local://indicators/002594_2024-09-30.json",
+        "published_at": "2024-09-30",
+        "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+        "confidence": 0.88,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_ak_001",
+        "source_type": "web",
+        "source": "akshare_eastmoney_news",
+        "title": "A股 比亚迪(002594) 相关资讯（东财）",
+        "url_or_path": null,
+        "published_at": "2026-04-21",
+        "excerpt": "002594 — http://finance.eastmoney.com/a/202604203710652881.html",
+        "confidence": 0.62,
+        "evidence_type": "fact"
+      }
+    ],
+    "confidence": {
+      "score": 0.8,
+      "level": "high",
+      "rationale": "置信度较高，因为财务和司法数据均显示比亚迪股份有限公司诉讼风险较低，但缺少更全面的内部管理指标和市场变化数据。"
+    }
+  }
+}

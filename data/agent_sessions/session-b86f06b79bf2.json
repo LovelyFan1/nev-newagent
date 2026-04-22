@@ -1,0 +1,61 @@
+{
+  "session_id": "session-b86f06b79bf2",
+  "created_at": "2026-04-19T12:53:20.485624+00:00",
+  "updated_at": "2026-04-19T12:53:20.485648+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-19T12:53:20.485644+00:00",
+      "question": "理想汽车最近一年经营情况怎么样",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "理想汽车 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#02015",
+          "published_at": "2026-04-19",
+          "excerpt": "2024年 营业收入=1444.60亿元；2024年 净利润=80.45亿元；2024年 研发费用=111.00亿元；2024年 经营活动现金流=159.33亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "理想汽车 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#02015",
+          "published_at": "2026-04-19",
+          "excerpt": "2024年 年度销量=50.05万辆；2024年 新能源汽车年度销量=50.05万辆；2024年 单车营收=28.87万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "理想汽车 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#02015",
+          "published_at": "2026-04-19",
+          "excerpt": "2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=0%",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_hk_daily",
+          "title": "港股 理想汽车(02015) 近期日线摘录",
+          "url_or_path": null,
+          "published_at": "20260419",
+          "excerpt": "date=2026-04-15; open=73.75; high=73.75; low=70.5; close=70.9; volume=11869190.0; amount=845353751.0 | date=2026-04-16; open=70.95; high=72.15; low=70.95; close=71.6; volume=7592709.0; amount=543448944.0 | date=2026-04-17; open=71.6; high=71.9; low=70.4; close=71.45; volume=8171675.0; amount=580386868.0",
+          "confidence": 0.68,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "理想汽车近一年经营状况良好，营收和净利润均实现增长，研发投入加大，司法合规方面表现良好，无被执行案件和失信记录。"
+    }
+  ]
+}

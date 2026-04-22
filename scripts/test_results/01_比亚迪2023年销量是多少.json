@@ -1,0 +1,103 @@
+{
+  "case_index": 1,
+  "description": "单企业销量提取",
+  "query": "比亚迪2023年销量是多少",
+  "status_code": 200,
+  "success": true,
+  "error_message": "",
+  "response": {
+    "status": "completed",
+    "session_id": "session-2dedf520678c",
+    "clarification": {
+      "required": false,
+      "questions": []
+    },
+    "answer": {
+      "summary": "根据提供的财务数据，比亚迪2023年的销量数据未直接给出，但通过2024年的销量数据可间接推断其增长趋势。",
+      "user_facing_reply": "您好，根据我们手头的数据，比亚迪2023年的销量数据并没有直接提供。不过，我们可以看到2024年比亚迪的年度销量达到了427.21万辆，这可以作为参考，了解比亚迪的销量增长趋势。",
+      "intent_type": "analysis",
+      "final_decision": null,
+      "decision_confidence": null,
+      "decision_conditions": [],
+      "key_findings": [
+        "比亚迪2024年年度销量为427.21万辆",
+        "比亚迪2024年新能源汽车年度销量与总销量相同，均为427.21万辆"
+      ],
+      "risk_level": "unknown",
+      "recommendations": [
+        "查阅比亚迪的年度报告获取更详细的销量数据",
+        "关注比亚迪的官方公告和新闻发布，了解最新销量信息"
+      ],
+      "traceable_conclusions": [
+        {
+          "conclusion": "比亚迪2024年年度销量为427.21万辆",
+          "evidence_refs": [
+            "ev_db_002"
+          ]
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "evidence_id": "ev_db_001",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 财务指标摘录（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 营业收入=7771.02亿元；2024年 净利润=402.54亿元；2024年 研发费用=531.95亿元；2024年 经营活动现金流=1334.54亿元",
+        "confidence": 0.92,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_db_002",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 产销与单车指标（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 年度销量=427.21万辆；2024年 新能源汽车年度销量=427.21万辆；2024年 单车营收=18.19万元/辆",
+        "confidence": 0.9,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_db_003",
+        "source_type": "db_cleaned",
+        "source": "nev_cleaned_metric",
+        "title": "比亚迪股份有限公司 司法与合规摘录（清洗库）",
+        "url_or_path": "file://nev_cleaned_cache.json#002594",
+        "published_at": "2026-04-21",
+        "excerpt": "2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=2.16%",
+        "confidence": 0.85,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_local_001",
+        "source_type": "local_indicator",
+        "source": "indicator_service",
+        "title": "比亚迪 指标摘要",
+        "url_or_path": "local://indicators/002594_2024-09-30.json",
+        "published_at": "2024-09-30",
+        "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+        "confidence": 0.88,
+        "evidence_type": "fact"
+      },
+      {
+        "evidence_id": "ev_ak_001",
+        "source_type": "web",
+        "source": "akshare_eastmoney_news",
+        "title": "A股 比亚迪(002594) 相关资讯（东财）",
+        "url_or_path": null,
+        "published_at": "2026-04-21",
+        "excerpt": "002594 — http://finance.eastmoney.com/a/202604203710652881.html",
+        "confidence": 0.62,
+        "evidence_type": "fact"
+      }
+    ],
+    "confidence": {
+      "score": 0.6,
+      "level": "medium",
+      "rationale": "置信度中等，因为虽然提供了2024年的销量数据，但缺少2023年的具体销量数据。"
+    }
+  }
+}

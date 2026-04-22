@@ -1,0 +1,16 @@
+{
+  "session_id": "session-b7625566cfb0",
+  "created_at": "2026-04-21T13:32:36.402090+00:00",
+  "updated_at": "2026-04-21T13:32:36.402102+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-21T13:32:36.402099+00:00",
+      "question": "上汽集团去年的总资产",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "needs_clarification",
+      "evidence": [],
+      "answer_summary": "结论范围不明确，请先补充时间范围后再生成分析。"
+    }
+  ]
+}

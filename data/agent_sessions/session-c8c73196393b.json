@@ -1,0 +1,39 @@
+{
+  "session_id": "session-c8c73196393b",
+  "created_at": "2026-04-19T06:55:50.991381+00:00",
+  "updated_at": "2026-04-19T06:55:50.991399+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-19T06:55:50.991395+00:00",
+      "question": "你认为近期理想汽车企业的情况如何",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "理想汽车回应考虑回购港股股份：只是在讨论方案的可能性",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e47c6f36f442809c2a9b44e0d5ca3a&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-03-12%2fdoc-inhqtqkm8490565.shtml&c=15555963880942841829&mkt=en-ww",
+          "published_at": "Thu, 12 Mar 2026 10:05:00 GMT",
+          "excerpt": "人民财讯3月12日电，记者从多位独立信源处获悉，理想汽车CEO李想近期正在考虑回购理想汽车部分港股市场股份，购回比例以及总额等仍在讨论中。记者求证理想官方，对方回应称：“只是在讨论方案的可能性。”如成功执行，这将成为公司成立以来首次回购。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "李想考虑回购部分理想汽车港股股份",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e47c6f36f442809c2a9b44e0d5ca3a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260311A06AQE00&c=5341210225933571132&mkt=en-ww",
+          "published_at": "Wed, 11 Mar 2026 09:49:00 GMT",
+          "excerpt": "3月11日消息，据《一见Auto》独家报道，理想汽车CEO李想近期正在考虑以个人名义回购部分理想汽车在港交所上市的股份。目前，回购比例、总金额等细节仍在内部讨论中。理想汽车官方回应称：“只是在讨论方案的可能性。” 若该计划最终实施，将成为理想 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "近期理想汽车企业情况显示，公司CEO李想正在考虑回购港股股份，但具体回购比例和总额仍在讨论中，尚未有明确决策。"
+    }
+  ]
+}

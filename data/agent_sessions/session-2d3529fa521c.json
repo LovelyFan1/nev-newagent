@@ -1,0 +1,70 @@
+{
+  "session_id": "session-2d3529fa521c",
+  "created_at": "2026-04-18T14:41:37.090972+00:00",
+  "updated_at": "2026-04-18T14:41:50.976857+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T14:41:37.090988+00:00",
+      "question": "你好啊",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：你好啊"
+    },
+    {
+      "timestamp": "2026-04-18T14:41:50.976848+00:00",
+      "question": "我不好",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_002",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "长城汽车 指标摘要",
+          "url_or_path": "local://indicators/601633_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "长城汽车 综合评分 N/A，风险等级 ORANGE，关注项: 产销严重偏差(库存积压)。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "我今天心情不好，但你坐我旁边，身上香香的，谢谢你~",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e39826480c4817bb5c80f8c0fcf50d&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2f%25E6%2588%2591%25E4%25BB%258A%25E5%25A4%25A9%25E5%25BF%2583%25E6%2583%2585%25E4%25B8%258D%25E5%25A5%25BD-%25E4%25BD%2586%25E4%25BD%25A0%25E5%259D%2590%25E6%2588%2591%25E6%2597%2581%25E8%25BE%25B9-%25E8%25BA%25AB%25E4%25B8%258A%25E9%25A6%2599%25E9%25A6%2599%25E7%259A%2584-%25E8%25B0%25A2%25E8%25B0%25A2%25E4%25BD%25A0%2far-AA20Dhan&c=7358059425119216572&mkt=en-ww",
+          "published_at": "Fri, 10 Apr 2026 23:54:31 GMT",
+          "excerpt": "“我收到了陌生人送来的‘漂流瓶’”。近日一名网友在高铁上看到了“前一任”乘客的来信这位写信的陌生朋友倾诉了自己即将考试的紧张“这次我是去参加对我来说很重要的一个考试心里还是有些紧张不过很高兴认识你我素未谋面的朋友祝你旅途顺利，天天开心”。“别找啦，信是我‘故意’留的”许多网友纷纷分享自己曾收到的来自陌生人的祝福“愿你永",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "“我只想把事情做好，不想搞关系”",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e39826480c4817bb5c80f8c0fcf50d&url=https%3a%2f%2fwww.36kr.com%2fp%2f2786628236280961&c=1536477873658958081&mkt=en-ww",
+          "published_at": "Wed, 22 May 2024 08:12:00 GMT",
+          "excerpt": "有多少人和我一样，刚从校园走进职场的时候，总觉得工作就是把事干好，就像学生时代成绩好就是王道。 可在公司里摸爬滚打几年后，逐渐认识到人际关系是逃不掉的话题，无论你人在怎样的企业、单位，身处什么样的职级、岗位，总免不掉与人打交道 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "用户表达了情绪不佳，但未提供具体问题。根据现有证据，无法直接关联用户情绪与企业运营、行业与风控分析。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "session_id": "session-a431f0f3c025",
+  "created_at": "2026-04-18T20:13:21.118096+00:00",
+  "updated_at": "2026-04-18T20:13:21.118115+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T20:13:21.118112+00:00",
+      "question": "请对比比亚迪和理想近1年的风险机会",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_eastmoney_news",
+          "title": "A股 比亚迪(002594) 相关资讯（东财）",
+          "url_or_path": null,
+          "published_at": "20260419",
+          "excerpt": "002594 — http://finance.eastmoney.com/a/202603023658479319.html",
+          "confidence": 0.62,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "比亚迪和理想汽车在近1年的风险机会对比分析显示，比亚迪风险等级为绿色，无特别关注项，而理想汽车的具体数据缺失，无法进行全面比较。"
+    }
+  ]
+}

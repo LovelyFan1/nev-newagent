@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>汽车金融分析智能体</title>
+
+<style>
+body{
+margin:0;
+overflow:hidden;
+background:black;
+font-family:Arial;
+}
+
+.title{
+position:fixed;
+left:30px;
+top:20px;
+color:#fff;
+font-size:18px;
+opacity:0.85;
+}
+
+/* ===== ⭐ 升级对话框（高级版） ===== */
+.chat-box{
+position:fixed;
+right:40px;
+top:60px;
+bottom:60px;
+width:340px;
+
+background:rgba(18,18,18,0.55);
+backdrop-filter:blur(25px);
+
+border-radius:20px;
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:
+0 0 40px rgba(255,255,255,0.06),
+inset 0 0 20px rgba(255,255,255,0.03);
+
+display:flex;
+flex-direction:column;
+}
+
+.chat-header{
+padding:18px;
+color:#fff;
+border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.chat-content{
+flex:1;
+padding:12px;
+overflow:auto;
+color:#ddd;
+font-size:13px;
+}
+
+.msg{margin:8px 0;}
+.msg.user{text-align:right;color:#ffd28a;}
+.msg.bot{text-align:left;color:#fff;}
+
+.chat-input{
+display:flex;
+padding:12px;
+gap:10px;
+border-top:1px solid rgba(255,255,255,0.08);
+}
+
+.chat-input input{
+flex:1;
+background:rgba(255,255,255,0.06);
+border:none;
+border-radius:12px;
+color:#fff;
+padding:12px;
+outline:none;
+}
+
+.chat-input button{
+width:42px;
+height:42px;
+border-radius:50%;
+border:none;
+background:linear-gradient(135deg,#d6b97a,#b8965c);
+color:#000;
+cursor:pointer;
+box-shadow:0 0 15px rgba(214,185,122,0.6);
+}
+</style>
+</head>
+
+<body>
+
+<div class="title">汽车金融分析智能体</div>
+
+<div class="chat-box">
+<div class="chat-header">AI 助手</div>
+<div class="chat-content" id="chat"></div>
+
+<div class="chat-input">
+<input id="input" placeholder="输入内容 / 上传文件...">
+<button onclick="sendMsg()">↑</button>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+<script>
+let scene,camera,renderer;
+let rootGroup,planet,ring,ringGlow;
+
+let isDown=false;
+let rotX=0.35;
+let rotY=0.6;
+
+init();
+
+/* ===== ⭐ 轻微流动星空（不会影响性能） ===== */
+let starField;
+
+function createMovingStars(){
+
+    const count = 2000;
+    const pos = new Float32Array(count*3);
+
+    for(let i=0;i<count;i++){
+        pos[i*3]   = (Math.random()-0.5)*200;
+        pos[i*3+1] = (Math.random()-0.5)*200;
+        pos[i*3+2] = -Math.random()*200;
+    }
+
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos,3));
+
+    const mat = new THREE.PointsMaterial({
+        size:0.6,
+        color:0xffffff,
+        transparent:true,
+        opacity:0.4,
+        depthWrite:false
+    });
+
+    starField = new THREE.Points(geo,mat);
+    scene.add(starField);
+}
+
+createMovingStars();
+
+animate();
+
+starField.rotation.y += 0.0003;
+
+function init(){
+
+scene=new THREE.Scene();
+
+/* ===== 🌌 电影级星空背景 ===== */
+function createGalaxyBackground(){
+
+    const canvas = document.createElement('canvas');
+    canvas.width = 4096;
+    canvas.height = 2048;
+
+    const ctx = canvas.getContext('2d');
+
+    /* ===== 深空渐变 ===== */
+    const gradient = ctx.createRadialGradient(
+        2000, 1000, 100,
+        2000, 1000, 2000
+    );
+    gradient.addColorStop(0, "#0a0a12");
+    gradient.addColorStop(0.4, "#050508");
+    gradient.addColorStop(1, "#000000");
+
+    ctx.fillStyle = gradient;
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+
+    /* ===== 银河雾（高级关键） ===== */
+    for(let i=0;i<8000;i++){
+        let x=Math.random()*canvas.width;
+        let y=Math.random()*canvas.height;
+
+        let alpha=Math.random()*0.04;
+
+        ctx.fillStyle=`rgba(255,220,160,${alpha})`;
+        ctx.fillRect(x,y,2,2);
+    }
+
+    /* ===== 远景星 ===== */
+    for(let i=0;i<3000;i++){
+        let x=Math.random()*canvas.width;
+        let y=Math.random()*canvas.height;
+
+        let size=Math.random()*1.2;
+        let alpha=Math.random()*0.6;
+
+        ctx.fillStyle=`rgba(255,255,255,${alpha})`;
+        ctx.beginPath();
+        ctx.arc(x,y,size,0,Math.PI*2);
+        ctx.fill();
+    }
+
+    /* ===== 近景亮星 ===== */
+    for(let i=0;i<400;i++){
+        let x=Math.random()*canvas.width;
+        let y=Math.random()*canvas.height;
+
+        ctx.fillStyle=`rgba(255,240,200,${Math.random()})`;
+        ctx.beginPath();
+        ctx.arc(x,y,Math.random()*1.8,0,Math.PI*2);
+        ctx.fill();
+    }
+
+    return new THREE.CanvasTexture(canvas);
+}
+
+scene.background = createGalaxyBackground();
+
+camera=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,0.1,1000);
+camera.position.set(0,0.8,6);
+
+renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setSize(innerWidth,innerHeight);
+renderer.setPixelRatio(window.devicePixelRatio);
+document.body.appendChild(renderer.domElement);
+
+/* ===== 唯一旋转组 ===== */
+rootGroup=new THREE.Group();
+rootGroup.position.x=-1.2;
+scene.add(rootGroup);
+
+/* ===== ⭐ 升级光点（更柔更干净） ===== */
+const canvas=document.createElement('canvas');
+canvas.width=128;canvas.height=128;
+const ctx=canvas.getContext('2d');
+
+const g=ctx.createRadialGradient(64,64,0,64,64,64);
+g.addColorStop(0,'rgba(255,255,255,1)');
+g.addColorStop(0.2,'rgba(255,240,200,0.95)');
+g.addColorStop(0.4,'rgba(255,210,140,0.6)');
+g.addColorStop(1,'rgba(255,200,120,0)');
+
+ctx.fillStyle=g;
+ctx.fillRect(0,0,128,128);
+
+const texture=new THREE.CanvasTexture(canvas);
+
+/* ===== 星球（结构不动） ===== */
+const count=20000;
+const pos=new Float32Array(count*3);
+
+for(let i=0;i<count;i++){
+let u=Math.random(),v=Math.random();
+let theta=2*Math.PI*u;
+let phi=Math.acos(2*v-1);
+let r=1.2;
+
+pos[i*3]=r*Math.sin(phi)*Math.cos(theta);
+pos[i*3+1]=r*Math.sin(phi)*Math.sin(theta);
+pos[i*3+2]=r*Math.cos(phi);
+}
+
+const geo=new THREE.BufferGeometry();
+geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+
+const mat=new THREE.PointsMaterial({
+size:0.04,  // ⭐ 稍微放大一点更高级
+map:texture,
+transparent:true,
+blending:THREE.AdditiveBlending,
+depthWrite:false
+});
+
+planet=new THREE.Points(geo,mat);
+rootGroup.add(planet);
+
+/* ===== 环带 ===== */
+const rc=30000;
+const rpos=new Float32Array(rc*3);
+
+for(let i=0;i<rc;i++){
+let a=Math.random()*Math.PI*2;
+let radius=2+Math.pow(Math.random(),2)*1.2;
+
+rpos[i*3]=Math.cos(a)*radius;
+rpos[i*3+1]=(Math.random()-0.5)*0.05;
+rpos[i*3+2]=Math.sin(a)*radius;
+}
+
+const rg=new THREE.BufferGeometry();
+rg.setAttribute('position',new THREE.BufferAttribute(rpos,3));
+
+const rm=new THREE.PointsMaterial({
+size:0.025,
+map:texture,
+transparent:true,
+opacity:0.65,
+blending:THREE.AdditiveBlending,
+depthWrite:false
+});
+
+ring=new THREE.Points(rg,rm);
+ring.rotation.x=0.55;
+rootGroup.add(ring);
+
+/* ===== 发光层 ===== */
+const glowMat=new THREE.PointsMaterial({
+size:0.05,
+map:texture,
+transparent:true,
+opacity:0.25,
+blending:THREE.AdditiveBlending,
+depthWrite:false
+});
+
+ringGlow=new THREE.Points(rg,glowMat);
+ringGlow.rotation.x=0.55;
+rootGroup.add(ringGlow);
+
+/* ===== 拖拽（不动） ===== */
+let px=0,py=0;
+
+window.addEventListener("mousedown",e=>{
+isDown=true;
+px=e.clientX;
+py=e.clientY;
+});
+
+window.addEventListener("mouseup",()=>isDown=false);
+
+window.addEventListener("mousemove",e=>{
+if(!isDown)return;
+
+let dx=e.clientX-px;
+let dy=e.clientY-py;
+
+rotY+=dx*0.005;
+rotX+=dy*0.005;
+
+px=e.clientX;
+py=e.clientY;
+});
+
+window.addEventListener("resize",()=>{
+camera.aspect=innerWidth/innerHeight;
+camera.updateProjectionMatrix();
+renderer.setSize(innerWidth,innerHeight);
+});
+}
+
+/* ===== 动画（完全不动核心） ===== */
+function animate(){
+requestAnimationFrame(animate);
+
+rootGroup.rotation.x=rotX;
+rootGroup.rotation.y=rotY;
+
+planet.rotation.y+=0.004;
+ring.rotation.y+=0.0012;
+ringGlow.rotation.y+=0.0012;
+
+renderer.render(scene,camera);
+}
+
+function sendMsg(){
+const input=document.getElementById("input");
+const chat=document.getElementById("chat");
+
+if(!input.value)return;
+
+chat.innerHTML+=`<div class="msg user">${input.value}</div>`;
+chat.innerHTML+=`<div class="msg bot">已接收，正在分析...</div>`;
+
+input.value="";
+chat.scrollTop=chat.scrollHeight;
+}
+</script>
+
+</body>
+</html>

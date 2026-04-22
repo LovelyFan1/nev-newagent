@@ -1,0 +1,61 @@
+{
+  "session_id": "session-1ef5f94799c0",
+  "created_at": "2026-04-19T13:06:27.122934+00:00",
+  "updated_at": "2026-04-19T13:06:27.122964+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-19T13:06:27.122958+00:00",
+      "question": "你认为特斯拉这几年发展怎么样",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "特斯拉中国 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#TSLA",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 营业收入=5865.12亿元；2022年 净利润=904.32亿元；2022年 研发费用=207.36亿元；2023年 营业收入=6967.44亿元；2023年 净利润=1080.00亿元；2023年 研发费用=223.92亿元；2024年 营业收入=7035.45亿元；2024年 净利润=514.80亿元；2024年 研发费用=274.32亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "特斯拉中国 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#TSLA",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 年度销量=131.40万辆；2022年 新能源汽车年度销量=131.40万辆；2022年 单车营收=44.64万元/辆；2023年 年度销量=181.00万辆；2023年 新能源汽车年度销量=181.00万辆；2023年 单车营收=38.49万元/辆；2024年 年度销量=179.00万辆；2024年 新能源汽车年度销量=179.00万辆；2024年 单车营收=39.30万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "特斯拉中国 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#TSLA",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 被执行案件数量=NA件；2023年 被执行案件数量=NA件；2024年 被执行案件数量=NA件；2024年 失信被执行次数=NA次；2024年 股权质押比例=NA%",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_us_daily",
+          "title": "美股 特斯拉(TSLA) 近期日线摘录",
+          "url_or_path": null,
+          "published_at": "20260419",
+          "excerpt": "date=2026-04-15 00:00:00; open=366.83; high=394.65; low=362.5; close=391.95; volume=113810355.0 | date=2026-04-16 00:00:00; open=393.81; high=394.06; low=381.8; close=388.9; volume=63515124.0 | date=2026-04-17 00:00:00; open=395.92; high=409.28; low=391.65; close=400.62; volume=90639888.0",
+          "confidence": 0.65,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "特斯拉近三年在营业收入、净利润和研发投入方面均呈现增长态势，销量稳步提升，但单车营收有所下降。"
+    }
+  ]
+}

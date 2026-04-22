@@ -1,0 +1,16 @@
+{
+  "session_id": "session-f3bd31fc6531",
+  "created_at": "2026-04-18T15:15:46.398499+00:00",
+  "updated_at": "2026-04-18T15:15:46.398533+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T15:15:46.398530+00:00",
+      "question": "你好呀",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [],
+      "answer_summary": "已识别为闲聊/问候话题：你好呀"
+    }
+  ]
+}

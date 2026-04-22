@@ -1,0 +1,94 @@
+{
+  "session_id": "session-5fbeb61410b8",
+  "created_at": "2026-04-21T11:38:53.368882+00:00",
+  "updated_at": "2026-04-21T11:38:53.368911+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-21T11:38:53.368906+00:00",
+      "question": "比亚迪和蔚来汽车近三年销量数据列出来",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "蔚来汽车 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#09866",
+          "published_at": "2026-04-21",
+          "excerpt": "2022年 新能源汽车年度销量=570485辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594.SZ",
+          "published_at": "2026-04-21",
+          "excerpt": "2022年 营业收入=424060635000元；2022年 净利润=17713104000元；2022年 经营活动现金流=140837657000元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "比亚迪 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#002594.SZ",
+          "published_at": "2026-04-21",
+          "excerpt": "2022年 年度销量=8677143辆；2022年 新能源汽车年度销量=10477321辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2022-12-31.json",
+          "published_at": "2022-12-31",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 YELLOW，关注项: 新能源转型落后行业, 短期偿债能力偏弱。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_eastmoney_news",
+          "title": "A股 比亚迪(002594) 相关资讯（东财）",
+          "url_or_path": null,
+          "published_at": "2026-04-21",
+          "excerpt": "002594 — http://finance.eastmoney.com/a/202604203710652881.html",
+          "confidence": 0.62,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_002",
+          "source_type": "web",
+          "source": "akshare_hk_daily",
+          "title": "港股 蔚来(09866) 近期日线摘录",
+          "url_or_path": null,
+          "published_at": "20260421",
+          "excerpt": "date=2026-04-16; open=51.25; high=52.8; low=51.0; close=52.7; volume=6310274.0; amount=330822199.0 | date=2026-04-17; open=54.0; high=54.95; low=53.8; close=54.5; volume=4398976.0; amount=239301277.0 | date=2026-04-20; open=53.75; high=54.1; low=53.1; close=53.25; volume=4078349.0; amount=218104130.0",
+          "confidence": 0.68,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "股市必读：比亚迪（002594）11月3日董秘有最新回复",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e761c79c254971801e03f51581e9e4&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fnews%2fother%2f%25E8%2582%25A1%25E5%25B8%2582%25E5%25BF%2585%25E8%25AF%25BB-%25E6%25AF%2594%25E4%25BA%259A%25E8%25BF%25AA-002594-11%25E6%259C%25883%25E6%2597%25A5%25E8%2591%25A3%25E7%25A7%2598%25E6%259C%2589%25E6%259C%2580%25E6%2596%25B0%25E5%259B%259E%25E5%25A4%258D%2far-AA1PLGtN&c=18027683535345988568&mkt=en-us",
+          "published_at": "Tue, 04 Nov 2025 08:11:00 GMT",
+          "excerpt": "海外市场更成为比亚迪业绩增长的重要引擎。 今年1-9月，比亚迪海外销量达70.16万辆，同比激增132%，远超2024年全年海外销量总和。 比亚迪将不忘初心，持续引领全球新能源汽车产业变革。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "比亚迪在最新评级中获得D级，表明存在经营风险。其优势在于财务健康维度得分较高，尤其是资产周转率和ROE表现突出，显示公司资产运营效率和盈利能力较强。然而，比亚迪面临短期偿债能力偏弱的风险，流动比率和速动比率均较低，可能影响其流动性管理。此外，公司在新能源转型方面落后于行业，需加快步伐以保持竞争力。"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "session_id": "session-d9bb0a13b023",
+  "created_at": "2026-04-18T20:12:59.244382+00:00",
+  "updated_at": "2026-04-18T20:12:59.244398+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T20:12:59.244395+00:00",
+      "question": "请对比比亚迪和理想近1年的风险机会",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "indicator_service",
+          "title": "比亚迪 指标摘要",
+          "url_or_path": "local://indicators/002594_2024-09-30.json",
+          "published_at": "2024-09-30",
+          "excerpt": "比亚迪 综合评分 N/A，风险等级 GREEN，关注项: 无。",
+          "confidence": 0.88,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_eastmoney_profile",
+          "title": "A股 比亚迪(002594) 基本资料",
+          "url_or_path": "https://quote.eastmoney.com/sz002594.html",
+          "published_at": "20260419",
+          "excerpt": "最新:103.78; 股票代码:002594; 股票简称:比亚迪; 总股本:9117197565.0; 流通股:3486613500.0; 总市值:946182763295.7; 流通市值:361840749030.0; 行业:乘用车; 上市时间:20110630",
+          "confidence": 0.72,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_002",
+          "source_type": "web",
+          "source": "akshare_eastmoney_news",
+          "title": "A股 比亚迪(002594) 相关资讯（东财）",
+          "url_or_path": null,
+          "published_at": "20260419",
+          "excerpt": "002594 — http://finance.eastmoney.com/a/202603023658479319.html",
+          "confidence": 0.62,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_003",
+          "source_type": "web",
+          "source": "akshare_hk_daily",
+          "title": "港股 理想(02015) 近期日线摘录",
+          "url_or_path": null,
+          "published_at": "20260419",
+          "excerpt": "日期=2026-04-15; 开盘=73.75; 收盘=70.9; 最高=73.75; 最低=70.5; 成交量=11869190; 成交额=845353744.0; 振幅=4.45; 涨跌幅=-2.88; 涨跌额=-2.1; 换手率=0.66 | 日期=2026-04-16; 开盘=70.95; 收盘=71.6; 最高=72.15; 最低=70.95; 成交量=7592709; 成交额=543448944.0; 振幅=1.69; 涨跌幅=0.99; 涨跌额=0.7; 换手率=0.42 | 日期=2026-04-17; 开盘=71.6; 收盘=71.45; 最高=71.9; 最低=70.4; 成交量=8171675; 成交额=580386864.0; 振幅=2.09; 涨跌幅=-0.21; 涨跌额=-0.15; 换手率=0.45",
+          "confidence": 0.68,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "比亚迪和理想汽车近1年的风险与机会对比显示，比亚迪风险等级为绿色，无特别关注项，而理想汽车股价波动较大，换手率相对较低。"
+    }
+  ]
+}

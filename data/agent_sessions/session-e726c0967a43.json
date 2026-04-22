@@ -1,0 +1,61 @@
+{
+  "session_id": "session-e726c0967a43",
+  "created_at": "2026-04-19T16:36:09.553024+00:00",
+  "updated_at": "2026-04-19T16:36:09.553079+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-19T16:36:09.553071+00:00",
+      "question": "蔚来汽车近三年销量是多少",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_db_001",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "蔚来汽车 财务指标摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#09866",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 营业收入=492.69亿元；2022年 净利润=-145.59亿元；2022年 研发费用=108.36亿元；2023年 营业收入=556.18亿元；2023年 净利润=-207.20亿元；2023年 研发费用=134.31亿元；2024年 营业收入=657.30亿元；2024年 净利润=-224.00亿元；2024年 研发费用=130.37亿元",
+          "confidence": 0.92,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_002",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "蔚来汽车 产销与单车指标（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#09866",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 年度销量=12.25万辆；2022年 新能源汽车年度销量=12.25万辆；2022年 单车营收=40.22万元/辆；2023年 年度销量=16.00万辆；2023年 新能源汽车年度销量=16.00万辆；2023年 单车营收=34.76万元/辆；2024年 年度销量=22.19万辆；2024年 新能源汽车年度销量=22.19万辆；2024年 单车营收=29.62万元/辆",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_db_003",
+          "source_type": "db_cleaned",
+          "source": "nev_cleaned_metric",
+          "title": "蔚来汽车 司法与合规摘录（清洗库）",
+          "url_or_path": "file://nev_cleaned_cache.json#09866",
+          "published_at": "2026-04-19",
+          "excerpt": "2022年 被执行案件数量=0件；2023年 被执行案件数量=0件；2024年 被执行案件数量=0件；2024年 失信被执行次数=0次；2024年 股权质押比例=0%",
+          "confidence": 0.85,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_ak_001",
+          "source_type": "web",
+          "source": "akshare_hk_daily",
+          "title": "港股 蔚来(09866) 近期日线摘录",
+          "url_or_path": null,
+          "published_at": "20260420",
+          "excerpt": "date=2026-04-15; open=52.0; high=52.1; low=51.25; close=51.55; volume=3741415.0; amount=192979772.0 | date=2026-04-16; open=51.25; high=52.8; low=51.0; close=52.7; volume=6310274.0; amount=330822199.0 | date=2026-04-17; open=54.0; high=54.95; low=53.8; close=54.5; volume=4398976.0; amount=239301277.0",
+          "confidence": 0.68,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "根据提供的数据，蔚来汽车近三年的销量逐年增长，从2022年的12.25万辆增长至2024年的22.19万辆。"
+    }
+  ]
+}

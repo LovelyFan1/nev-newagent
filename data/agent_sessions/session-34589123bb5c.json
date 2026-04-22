@@ -1,0 +1,71 @@
+{
+  "session_id": "session-34589123bb5c",
+  "created_at": "2026-04-18T07:58:47.032597+00:00",
+  "updated_at": "2026-04-18T07:58:47.036174+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T07:58:47.032608+00:00",
+      "question": "首轮问题：请分析测试车企近1年风险",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "test",
+          "title": "本地摘要",
+          "url_or_path": "local://x",
+          "published_at": "2026-01-01",
+          "excerpt": "盈利尚可",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "test",
+          "title": "新闻摘要",
+          "url_or_path": "https://example.com/a",
+          "published_at": "2026-01-02",
+          "excerpt": "行业动态",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "这是模型生成的与问题相关的摘要，聚焦用户所问的风险点。"
+    },
+    {
+      "timestamp": "2026-04-18T07:58:47.036167+00:00",
+      "question": "追问：现金流与回款质量如何？",
+      "time_range": "近1年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_local_001",
+          "source_type": "local_indicator",
+          "source": "test",
+          "title": "本地摘要",
+          "url_or_path": "local://x",
+          "published_at": "2026-01-01",
+          "excerpt": "盈利尚可",
+          "confidence": 0.9,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "test",
+          "title": "新闻摘要",
+          "url_or_path": "https://example.com/a",
+          "published_at": "2026-01-02",
+          "excerpt": "行业动态",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "这是模型生成的与问题相关的摘要，聚焦用户所问的风险点。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "session_id": "session-9f0709db8736",
+  "created_at": "2026-04-21T13:32:25.769871+00:00",
+  "updated_at": "2026-04-21T13:32:25.769888+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-21T13:32:25.769885+00:00",
+      "question": "小米汽车近两年销量",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "needs_clarification",
+      "evidence": [],
+      "answer_summary": "缺少企业指向信息，无法进入分析流程。"
+    }
+  ]
+}

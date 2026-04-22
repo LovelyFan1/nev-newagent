@@ -1,0 +1,69 @@
+{
+  "session_id": "session-881035166968",
+  "created_at": "2026-04-18T21:05:24.549713+00:00",
+  "updated_at": "2026-04-18T21:06:35.057247+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-18T21:05:24.549727+00:00",
+      "question": "理想汽车最近舆情怎么样",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "2025全年净利润暴跌近9成，理想汽车怎么了？",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3f209ff32484babdb7550fd043f51&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20260312A07R0Y00&c=14780673528752391459&mkt=en-ww",
+          "published_at": "Thu, 12 Mar 2026 11:54:00 GMT",
+          "excerpt": "2026年理想汽车预计交付目标约为55万辆，月均需交付4.58万辆。 在主力产品L系列面临问界、小米等强敌围剿，纯电i系列尚未打开市场的关键节点，将大量资源投向AI、芯片研发与机器人等长周期领域，可能削弱对汽车主业的产品迭代力度。",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        },
+        {
+          "evidence_id": "ev_web_002",
+          "source_type": "web",
+          "source": "Bing News 中文",
+          "title": "李想考虑回购部分理想汽车港股市场股份",
+          "url_or_path": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e3f209ff32484babdb7550fd043f51&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-03-11%2fdoc-inhqrfcr5534186.shtml&c=2673195513058666775&mkt=en-ww",
+          "published_at": "Wed, 11 Mar 2026 09:15:00 GMT",
+          "excerpt": "近期的理想汽车并不好过。2026年开年以来，公司多位中高层出走，包括前第二产品线负责人张骁、前基座模型负责人陈伟、前智驾负责人郎咸朋、前Soc负责人秦东等。《一见Auto》获悉，智能驾驶产品负责人韩龄也已于3月9日正式离职。除秦东外，其他几位都是 ...",
+          "confidence": 0.7,
+          "evidence_type": "fact"
+        }
+      ],
+      "answer_summary": "近三年理想汽车面临多重挑战，包括财务状况恶化、高层人员流失和市场竞争加剧。"
+    },
+    {
+      "timestamp": "2026-04-18T21:05:43.700238+00:00",
+      "question": "那值得投资吗",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "needs_clarification",
+      "evidence": [],
+      "answer_summary": "缺少企业指向信息，无法进入分析流程。"
+    },
+    {
+      "timestamp": "2026-04-18T21:06:35.057237+00:00",
+      "question": "那理想汽车值得投资吗",
+      "time_range": "近3年",
+      "output_mode": "answer",
+      "status": "completed",
+      "evidence": [
+        {
+          "evidence_id": "ev_web_001",
+          "source_type": "web",
+          "source": "trusted_public_feeds",
+          "title": "公开信息检索结果",
+          "url_or_path": null,
+          "published_at": "2026-04-18",
+          "excerpt": "未检索到可用联网公开信息，当前回答主要基于本地指标数据。",
+          "confidence": 0.35,
+          "evidence_type": "inference"
+        }
+      ],
+      "answer_summary": "理想汽车近三年面临财务、人员和市场竞争挑战，投资决策需考虑多维度因素。"
+    }
+  ]
+}

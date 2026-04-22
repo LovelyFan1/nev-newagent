@@ -1,0 +1,16 @@
+{
+  "session_id": "session-ee611b70d428",
+  "created_at": "2026-04-21T13:31:03.859685+00:00",
+  "updated_at": "2026-04-21T13:31:03.859697+00:00",
+  "turns": [
+    {
+      "timestamp": "2026-04-21T13:31:03.859694+00:00",
+      "question": "比亚迪诉讼风险",
+      "time_range": null,
+      "output_mode": "answer",
+      "status": "needs_clarification",
+      "evidence": [],
+      "answer_summary": "结论范围不明确，请先补充时间范围后再生成分析。"
+    }
+  ]
+}
